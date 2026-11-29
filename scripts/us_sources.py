@@ -227,19 +227,25 @@ US_COLLECTORS = {
 MONTHS_EN = r"January|February|March|April|May|June|July|August|September|October|November|December|Jan\.?|Feb\.?|Mar\.?|Apr\.?|Jun\.?|Jul\.?|Aug\.?|Sept?\.?|Oct\.?|Nov\.?|Dec\.?"
 
 
+MON_NUM = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
 def guess_date(text: str, href: str, year_rx=None):
     """Дата з тексту поруч із посиланням або з імені файлу; повертає (date|рядок року|None, точна?)."""
-    for rx in (r"(\d{1,2})/(\d{1,2})/(\d{4})", rf"({MONTHS_EN})\s+(\d{{1,2}}),?\s+(\d{{4}})"):
-        m = re.search(rx, text)
-        if m:
-            d = to_date(m.group(0).replace(",", "")) if "/" not in m.group(0) else None
-            if "/" in m.group(0):
-                try:
-                    d = date(int(m.group(3)), int(m.group(1)), int(m.group(2)))
-                except ValueError:
-                    d = None
-            if d:
-                return d, True
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", text)
+    if m:
+        try:
+            return date(int(m.group(3)), int(m.group(1)), int(m.group(2))), True
+        except ValueError:
+            pass
+    m = re.search(rf"({MONTHS_EN})\s+(\d{{1,2}}),?\s+(\d{{4}})", text)
+    if m:
+        mon = MON_NUM.get(m.group(1).lower().rstrip(".")[:3])
+        try:
+            if mon:
+                return date(int(m.group(3)), mon, int(m.group(2))), True
+        except ValueError:
+            pass
     fn = urllib.parse.unquote(href)
     m = re.search(r"(20\d{2})[.\-_](\d{2})[.\-_](\d{2})", fn)
     if m:
@@ -261,7 +267,7 @@ def guess_date(text: str, href: str, year_rx=None):
 def collect_generic(src, cfg, since, until):
     page = _get(cfg["url"])
     m = re.search(r"(?s)<main.*?</main>", page)
-    body = m.group(0) if m else page
+    body = m.group(0) if m and not cfg.get("whole_page") else page
     parts = re.split(r'(<a[^>]+href=["\'][^"\'#]+["\'][^>]*>.*?</a>)', body, flags=re.S | re.I)
     out, seen = [], set()
     for i, part in enumerate(parts):
@@ -300,6 +306,17 @@ GENERIC = {
     "US-IN": {"url": "https://www.in.gov/courts/ojar/jd-process/disciplinary-opinions", "href": r"\.pdf|opinion\?Id=",
               "keep": r"In the Matter", "year": r"\b(\d{2})S-JD-", "number": r"\d{2}S-JD-\d+",
               "kind": "Indiana Supreme Court: judicial discipline opinion/order"},
+    "US-AR": {"url": "https://jddc.arkansas.gov/commission-final-actions/", "href": r"\.pdf",
+              "keep": r"^Judge", "kind": "Judicial Discipline & Disability Commission: final action"},
+    "US-NC": {"url": "https://www.nccourts.gov/commissions/judicial-standards-commission/disciplinary-decisions-and-orders",
+              "href": r"/assets/inline-files/", "skip": r"form|rules|jsc\d{2}-",
+              "year": r"(?:^|[^\d])(20\d{2})(?:[^\d]|$)", "kind": "Supreme Court of North Carolina: judicial discipline order"},
+    "US-KY": {"url": "https://kycourts.gov/Courts/Pages/Judicial-Conduct-Commission.aspx", "href": r"JCC(?:%20|\s)Actions",
+              "skip": r"formal\s*proceedings", "whole_page": True, "kind": "Judicial Conduct Commission: order"},
+    "US-GA": {"url": "https://gajqc.gov/", "href": r"/wp-content/uploads/",
+              "keep": r"supreme court|disposition|reprimand|removal|suspen|censure|order|opinion",
+              "skip": r"press release|public statement|candidate|annual report|rules|appointed",
+              "kind": "Judicial Qualifications Commission / Supreme Court of Georgia"},
     "US-IL": {"url": "https://jib.illinois.gov/complaints-filed-with-the-courts-commission/orders-complaints.html",
               "href": r"\.pdf", "keep": r"\bCC\b", "year": r"\b(\d{2})\s*CC\s*\d", "number": r"\d{2}\s*CC\s*\d+",
               "lookback": 3, "kind": "Illinois Courts Commission: order (рік у номері — рік подання скарги)"},
@@ -317,4 +334,8 @@ US_SOURCES.update({
     "US-MN": "США, Міннесота — Board on Judicial Standards",
     "US-IN": "США, Індіана — Commission on Judicial Qualifications / Supreme Court",
     "US-IL": "США, Іллінойс — Courts Commission",
+    "US-AR": "США, Арканзас — Judicial Discipline & Disability Commission",
+    "US-NC": "США, Північна Кароліна — Supreme Court (Judicial Standards Commission)",
+    "US-KY": "США, Кентуккі — Judicial Conduct Commission",
+    "US-GA": "США, Джорджія — Judicial Qualifications Commission",
 })

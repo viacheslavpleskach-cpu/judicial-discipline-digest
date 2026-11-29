@@ -23,6 +23,10 @@
 | `US-AL` | Алабама — Court of the Judiciary | остаточні рішення |
 | `US-MN` | Міннесота — Board on Judicial Standards | публічні догани |
 | `US-IN` | Індіана — Supreme Court (Commission on Judicial Qualifications) | рішення й ухвали у дисциплінарних справах |
+| `US-AR` | Арканзас — Judicial Discipline & Disability Commission | остаточні рішення комісії |
+| `US-NC` | Північна Кароліна — Supreme Court (Judicial Standards Commission) | рішення Верховного суду у дисциплінарних справах |
+| `US-KY` | Кентуккі — Judicial Conduct Commission | догани, угоди, зупинення повноважень (без журналів проваджень) |
+| `US-GA` | Джорджія — Judicial Qualifications Commission | рішення комісії й Верховного суду з розділу «Recent Actions» |
 | `US-IL` | Іллінойс — Courts Commission | рішення; рік у номері справи — рік подання скарги, тож беруться справи за три роки до початку періоду |
 
 Сайти, закриті для хмарних запитів (Judicial Conduct Reporter NCSC, Литва — TGT і TEDK, Нью-Йорк, Теннессі, Мериленд, Нью-Гемпшир), збираються щомісячним завданням через браузер власника. Їхні реєстри лежать на Google Диску і додаються до дайджесту на етапі обробки.
