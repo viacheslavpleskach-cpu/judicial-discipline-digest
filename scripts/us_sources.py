@@ -286,6 +286,8 @@ def collect_generic(src, cfg, since, until):
             continue
         seen.add(url)
         after = one_line(" ".join(parts[i + 1:i + 2]))[:200]
+        if cfg.get("date_before"):           # дата стоїть у рядку таблиці перед посиланням
+            after = one_line(parts[i - 1] if i else "")[-200:]
         d, exact = guess_date(label + " " + after, href, cfg.get("year"))
         if d is None:
             continue
@@ -302,7 +304,7 @@ def collect_generic(src, cfg, since, until):
 
 GENERIC = {
     "US-MN": {"url": "https://www.bjs.state.mn.us/board-and-panel-public-reprimands", "href": r"/file/",
-              "keep": r"reprimand|censure|suspen|removal", "kind": "Public reprimand (Board on Judicial Standards)"},
+              "keep": r"reprimand|censure|suspen|removal", "date_before": True, "kind": "Public reprimand (Board on Judicial Standards)"},
     "US-IN": {"url": "https://www.in.gov/courts/ojar/jd-process/disciplinary-opinions", "href": r"\.pdf|opinion\?Id=",
               "keep": r"In the Matter", "year": r"\b(\d{2})S-JD-", "number": r"\d{2}S-JD-\d+",
               "kind": "Indiana Supreme Court: judicial discipline opinion/order"},

@@ -264,7 +264,12 @@ def get_text(c) -> tuple:
         return "", f"HTTP {st}"
     if raw[:5] == b"%PDF-":
         t = pdf_to_text(raw)
-        if len(re.sub(r"\s+", "", t)) < 300 and c.get("lang", "en") == "en":   # скан: розпізнати текст
+        letters = sum(ch.isalpha() and ch.isascii() for ch in t)
+        words = len(re.findall(r"\b(?:the|and|of|to|judge|court)\b", t, re.I))
+        garbled = len(t) > 500 and (letters / max(len(t), 1) < 0.45 or words < len(t) / 2000)
+        pages = t.count("\f") + 1                                 # pdftotext розділяє сторінки \f
+        sparse = pages >= 3 and len(re.sub(r"\s+", "", t)) / pages < 250   # текстовий шар лише на частині сторінок
+        if (len(re.sub(r"\s+", "", t)) < 300 or garbled or sparse) and c.get("lang", "en") == "en":   # скан або зіпсоване кодування
             return ocr_pdf(raw), "pdf (OCR, вибіркові сторінки)"
         return t, "pdf"
     if raw[:2] == b"PK":
@@ -411,7 +416,9 @@ def record(r, c, old, run):
 def cmd_zapys(a):
     base = load()
     rish = {r["id"]: r for r in read_jsonl(RISHENNIA)}
-    files = sorted(ROBOTA.glob("rezultaty_*.json")) + [Path(f) for f in a.file.split(",") if f]
+    files = sorted(ROBOTA.glob("rezultaty_*.json"))
+    files += [Path(f) for f in a.file.split(",") if f and Path(f).resolve() not in {x.resolve() for x in files}]
+    done_files = []
     inc = exc = post = 0
     for f in files:
         for r in json.loads(Path(f).read_text(encoding="utf-8")):
@@ -435,9 +442,11 @@ def cmd_zapys(a):
             c["status"] = "done"
             inc += 1
         if Path(f).parent == ROBOTA:
-            Path(f).rename(Path(f).with_suffix(".prijnato"))
+            done_files.append(Path(f))
     write_jsonl(RISHENNIA, sorted(rish.values(), key=lambda r: (str(r.get("date") or ""), r["id"]), reverse=True))
     save(base)
+    for f in done_files:                       # перейменовуємо лише після збереження бази
+        f.rename(f.with_suffix(".prijnato"))
     print(f"Прийнято в дайджест: {inc}; відхилено: {exc}; відкладено: {post}; у базі рішень: {len(rish)}")
 
 
