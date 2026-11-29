@@ -1,0 +1,550 @@
+run_id;chas;etap;sud;id;symvoly;tokeny_oc;prymitka
+2026-11-29;2026-11-29T19:00:25+00:00;dysk;;;0;0;імпорт з Диска: {'chrome': 129, 'new': 179}
+2026-11-29;2026-11-29T19:00:33+00:00;tekst;CA-ON;CA-ON:Justice Paul Currie — Summary of Decision;7471;2197;pdf
+2026-11-29;2026-11-29T19:00:34+00:00;tekst;CA-ON;CA-ON:Justice Paul Currie — Reasons for Decision (posted on 3 March 2026);174289;51261;pdf
+2026-11-29;2026-11-29T19:00:36+00:00;tekst;CZ;CZ:11 Kss 2/2023 - 237;166995;49116;html
+2026-11-29;2026-11-29T19:00:37+00:00;tekst;CZ;CZ:16 Kss 5/2023 - 63;31094;9145;html
+2026-11-29;2026-11-29T19:00:38+00:00;tekst;CZ;CZ:16 Kss 1/2024 - 64;44362;13047;html
+2026-11-29;2026-11-29T19:00:40+00:00;tekst;CZ;CZ:16 Kss 5/2022 - 175;3755;1104;html
+2026-11-29;2026-11-29T19:00:41+00:00;tekst;CZ;CZ:16 Kss 6/2022 - 61;4134;1215;html
+2026-11-29;2026-11-29T19:00:42+00:00;tekst;CZ;CZ:16 Kss 7/2022 - 148;3763;1106;html
+2026-11-29;2026-11-29T19:00:44+00:00;tekst;CZ;CZ:11 Kss 2/2024 - 72;59682;17553;html
+2026-11-29;2026-11-29T19:00:46+00:00;tekst;CZ;CZ:13 Kss 5/2023 - 57;20204;5942;html
+2026-11-29;2026-11-29T19:00:47+00:00;tekst;CZ;CZ:11 Kss 5/2023 - 156;178085;52377;html
+2026-11-29;2026-11-29T19:00:48+00:00;tekst;CZ;CZ:11 Kss 1/2024 - 73;34200;10058;html
+2026-11-29;2026-11-29T19:00:50+00:00;tekst;CZ;CZ:13 Kss 1/2024 - 86;56171;16520;html
+2026-11-29;2026-11-29T19:00:52+00:00;tekst;CZ;CZ:13 Kss 2/2024 - 92;23186;6819;html
+2026-11-29;2026-11-29T19:00:53+00:00;tekst;CZ;CZ:16 Kss 2/2024 - 167;132166;38872;html
+2026-11-29;2026-11-29T19:00:54+00:00;tekst;CZ;CZ:16 Kss 5/2023 - 207;118860;34958;html
+2026-11-29;2026-11-29T19:00:56+00:00;tekst;CZ;CZ:13 Kss 4/2024 - 19;2690;791;html
+2026-11-29;2026-11-29T19:00:57+00:00;tekst;CZ;CZ:13 Kss 3/2024 - 55;29360;8635;html
+2026-11-29;2026-11-29T19:00:59+00:00;tekst;CZ;CZ:16 Kss 3/2024 - 122;125650;36955;html
+2026-11-29;2026-11-29T19:01:00+00:00;tekst;CZ;CZ:16 Kss 4/2024 - 28;2650;779;html
+2026-11-29;2026-11-29T19:01:02+00:00;tekst;CZ;CZ:11 Kss 3/2024 - 100;4384;1289;html
+2026-11-29;2026-11-29T19:01:04+00:00;tekst;CZ;CZ:11 Kss 4/2024 - 159;5150;1514;html
+2026-11-29;2026-11-29T19:01:05+00:00;tekst;CZ;CZ:11 Kss 5/2024 - 92;5000;1470;html
+2026-11-29;2026-11-29T19:01:05+00:00;tekst;FI;FI:KKO:2026:44;320;94;html
+2026-11-29;2026-11-29T19:01:06+00:00;tekst;LV-DT;LV-DT:DT-1/2024;32388;9525;docx
+2026-11-29;2026-11-29T19:01:13+00:00;tekst;LV-DT;LV-DT:DT-1/2025;13702;4030;docx
+2026-11-29;2026-11-29T19:01:20+00:00;tekst;LV-DT;LV-DT:DT-2/2025;3434;1010;docx
+2026-11-29;2026-11-29T19:01:22+00:00;tekst;LV-DT;LV-DT:DT-1/2026;33891;9967;docx
+2026-11-29;2026-11-29T19:01:25+00:00;tekst;LV-TDK;LV-TDK:D-6/2025;19124;5624;pdf
+2026-11-29;2026-11-29T19:01:28+00:00;tekst;LV-TDK;LV-TDK:D-1/2026;18068;5314;pdf
+2026-11-29;2026-11-29T19:01:30+00:00;tekst;LV-TDK;LV-TDK:D-2/2026;10165;2989;pdf
+2026-11-29;2026-11-29T19:01:33+00:00;tekst;LV-TDK;LV-TDK:D-4/2026;20415;6004;pdf
+2026-11-29;2026-11-29T19:01:36+00:00;tekst;LV-TDK;LV-TDK:D-3/2026;9122;2682;pdf
+2026-11-29;2026-11-29T19:01:38+00:00;tekst;LV-TDK;LV-TDK:D-5/2026;14099;4146;pdf
+2026-11-29;2026-11-29T19:01:40+00:00;tekst;LV-TDK;LV-TDK:D-6/2026;10563;3106;pdf
+2026-11-29;2026-11-29T19:01:43+00:00;tekst;LV-TDK;LV-TDK:D-7/2026;16246;4778;pdf
+2026-11-29;2026-11-29T19:01:45+00:00;tekst;LV-TDK;LV-TDK:D-8/2026;13672;4021;docx
+2026-11-29;2026-11-29T19:01:47+00:00;tekst;LV-TDK;LV-TDK:D-9/2026;13055;3839;pdf
+2026-11-29;2026-11-29T19:01:48+00:00;tekst;SK;SK:31D/17/2021;3620;1064;html
+2026-11-29;2026-11-29T19:01:50+00:00;tekst;SK;SK:33D/22/2022;2850;838;html
+2026-11-29;2026-11-29T19:01:51+00:00;tekst;SK;SK:31D/11/2023;1905;560;html
+2026-11-29;2026-11-29T19:01:53+00:00;tekst;SK;SK:disciplinarny-senat-rozhodol-ze-sudca-porusil-povinnost-byt-;2715;798;html
+2026-11-29;2026-11-29T19:01:54+00:00;tekst;SK;SK:32D/9/2024;3651;1073;html
+2026-11-29;2026-11-29T19:01:56+00:00;tekst;SK;SK:32D/6/2023 (2024-10-24);3675;1080;html
+2026-11-29;2026-11-29T19:01:57+00:00;tekst;SK;SK:32D/16/2023;3066;901;html
+2026-11-29;2026-11-29T19:01:59+00:00;tekst;SK;SK:33D/6/2024;2733;803;html
+2026-11-29;2026-11-29T19:02:00+00:00;tekst;SK;SK:41Do/1/2025;65357;19222;pdf
+2026-11-29;2026-11-29T19:02:02+00:00;tekst;SK;SK:33D/2/2025;1843;542;html
+2026-11-29;2026-11-29T19:02:03+00:00;tekst;SK;SK:32D/6/2023;3763;1106;html
+2026-11-29;2026-11-29T19:02:05+00:00;tekst;SK;SK:32D/5/2025;1990;585;html
+2026-11-29;2026-11-29T19:02:06+00:00;tekst;SK;SK:32D/3/2025 (2025-12-02);1490;438;html
+2026-11-29;2026-11-29T19:02:08+00:00;tekst;SK;SK:31D/2/2025;1519;446;html
+2026-11-29;2026-11-29T19:02:09+00:00;tekst;SK;SK:32D/3/2025;7495;2204;html
+2026-11-29;2026-11-29T19:02:11+00:00;tekst;SK;SK:42Do/1/2025;0;0;HTTP 404
+2026-11-29;2026-11-29T19:02:12+00:00;tekst;US-AK;US-AK:acjc.alaska.gov/advopinions.html;79439;23364;html
+2026-11-29;2026-11-29T19:02:13+00:00;tekst;US-AK;US-AK:acjc.alaska.gov/docs/WEBav99-1.pdf;811;238;pdf
+2026-11-29;2026-11-29T19:02:24+00:00;tekst;US-AK;US-AK:acjc.alaska.gov/index.html;12654;3721;html
+2026-11-29;2026-11-29T19:02:30+00:00;tekst;US-AK;US-AK:courts.alaska.gov/sco/docs/sco2049attachment.pdf;264753;77868;pdf
+2026-11-29;2026-11-29T19:02:31+00:00;tekst;US-AL;US-AL:COJ 66 — : Final Judgment;7;2;pdf
+2026-11-29;2026-11-29T19:02:31+00:00;tekst;US-AR;US-AR:C.-Williams-Press-release.pdf;1;0;pdf
+2026-11-29;2026-11-29T19:02:33+00:00;tekst;US-AR2;US-AR2:media.ark.org/jddc/21188-Karren-Censure.pdf;13;3;pdf
+2026-11-29;2026-11-29T19:02:33+00:00;tekst;US-AR2;US-AR2:opinions.arcourts.gov/ark/supremecourt/en/498133/1/document.do;5047;1484;pdf
+2026-11-29;2026-11-29T19:02:35+00:00;tekst;US-AR2;US-AR2:opinions.arcourts.gov/ark/supremecourt/en/521258/1/document.do;5443;1600;pdf
+2026-11-29;2026-11-29T19:02:36+00:00;tekst;US-AR2;US-AR2:opinions.arcourts.gov/ark/supremecourt/en/521501/1/document.do;15126;4448;pdf
+2026-11-29;2026-11-29T19:02:37+00:00;tekst;US-AZ;US-AZ:2024-004;1761;517;pdf
+2026-11-29;2026-11-29T19:02:38+00:00;tekst;US-AZ;US-AZ:2024-032;1761;517;pdf
+2026-11-29;2026-11-29T19:02:40+00:00;tekst;US-AZ;US-AZ:2024-043;8987;2643;pdf
+2026-11-29;2026-11-29T19:02:41+00:00;tekst;US-AZ;US-AZ:2024-110;34710;10208;pdf
+2026-11-29;2026-11-29T19:02:43+00:00;tekst;US-AZ;US-AZ:2024-128;7531;2215;pdf
+2026-11-29;2026-11-29T19:02:44+00:00;tekst;US-AZ;US-AZ:2024-155;14;4;pdf
+2026-11-29;2026-11-29T19:02:45+00:00;tekst;US-AZ;US-AZ:2024-215;1522;447;pdf
+2026-11-29;2026-11-29T19:02:48+00:00;tekst;US-AZ;US-AZ:2024-246;83;24;pdf
+2026-11-29;2026-11-29T19:02:51+00:00;tekst;US-AZ;US-AZ:2024-366;11048;3249;pdf
+2026-11-29;2026-11-29T19:02:52+00:00;tekst;US-AZ;US-AZ:2024-408;2840;835;pdf
+2026-11-29;2026-11-29T19:02:53+00:00;tekst;US-AZ;US-AZ:2024-470;38945;11454;pdf
+2026-11-29;2026-11-29T19:02:55+00:00;tekst;US-AZ;US-AZ:2024-501;8223;2418;pdf
+2026-11-29;2026-11-29T19:02:56+00:00;tekst;US-AZ;US-AZ:2025-342;26;7;pdf
+2026-11-29;2026-11-29T19:02:58+00:00;tekst;US-AZ;US-AZ:2025-394;32930;9685;pdf
+2026-11-29;2026-11-29T19:02:59+00:00;tekst;US-AZ;US-AZ:2025-400;1676;492;pdf
+2026-11-29;2026-11-29T19:03:01+00:00;tekst;US-AZ;US-AZ:2025-490;18485;5436;pdf
+2026-11-29;2026-11-29T19:03:05+00:00;tekst;US-AZ;US-AZ:2025-503;286;84;pdf
+2026-11-29;2026-11-29T19:03:06+00:00;tekst;US-AZ;US-AZ:2025-507;2852;838;pdf
+2026-11-29;2026-11-29T19:03:09+00:00;tekst;US-AZ;US-AZ:2025-527;286;84;pdf
+2026-11-29;2026-11-29T19:03:10+00:00;tekst;US-AZ;US-AZ:2025-545;13354;3927;pdf
+2026-11-29;2026-11-29T19:03:11+00:00;tekst;US-AZ;US-AZ:2025-551;5932;1744;pdf
+2026-11-29;2026-11-29T19:03:13+00:00;tekst;US-AZ;US-AZ:2025-607;12792;3762;pdf
+2026-11-29;2026-11-29T19:03:14+00:00;tekst;US-AZ;US-AZ:2025-642;32576;9581;pdf
+2026-11-29;2026-11-29T19:03:15+00:00;tekst;US-CA;US-CA:Johnson_9_Cal.5th_CJP_Supp._1;251276;73904;pdf
+2026-11-29;2026-11-29T19:03:16+00:00;tekst;US-CA;US-CA:Laettner_8_Cal.5th_CJP_Supp._1;176405;51883;pdf
+2026-11-29;2026-11-29T19:03:17+00:00;tekst;US-CA;US-CA:Healy_DO_Pub_Admon_5-23-2024;37429;11008;pdf
+2026-11-29;2026-11-29T19:03:19+00:00;tekst;US-CA;US-CA:Inq.-208-Mallery-Tony-R-Decision-and-Order-05-02-24;240600;70764;pdf
+2026-11-29;2026-11-29T19:03:21+00:00;tekst;US-CA;US-CA:Kreis_DO_Censure_Bar_Stip_5-28-24;139314;40974;pdf
+2026-11-29;2026-11-29T19:03:22+00:00;tekst;US-CA;US-CA:Cole_DO_Censure_Stip_05-29-24;31506;9266;pdf
+2026-11-29;2026-11-29T19:03:23+00:00;tekst;US-CA;US-CA:Griego_Pub_Adm_07-11-2024;42494;12498;pdf
+2026-11-29;2026-11-29T19:03:25+00:00;tekst;US-CA;US-CA:Healy_Pub_Adm_07-16-2024;54244;15954;pdf
+2026-11-29;2026-11-29T19:03:26+00:00;tekst;US-CA;US-CA:Greenberg_DO_Pub_Adm_9-10-2024;17353;5103;pdf
+2026-11-29;2026-11-29T19:03:28+00:00;tekst;US-CA;US-CA:Bertoli_DO_Pub_Adm_10-30-24;38915;11445;pdf
+2026-11-29;2026-11-29T19:03:29+00:00;tekst;US-CA;US-CA:Adams_Pub_Adm_12_10_24;22180;6523;pdf
+2026-11-29;2026-11-29T19:03:31+00:00;tekst;US-CA;US-CA:Mitchell_Pub_Adm_2-11-25;11132;3274;pdf
+2026-11-29;2026-11-29T19:03:32+00:00;tekst;US-CA;US-CA:Bailey_Pub_Adm_2-13-25;38486;11319;pdf
+2026-11-29;2026-11-29T19:03:34+00:00;tekst;US-CA;US-CA:Cochran_DO_Pub_Adm_2-19-25;42750;12573;pdf
+2026-11-29;2026-11-29T19:03:35+00:00;tekst;US-CA;US-CA:Shore_Pub_Adm_04-03-25;23379;6876;pdf
+2026-11-29;2026-11-29T19:03:37+00:00;tekst;US-CA;US-CA:Carrozzo_DO_Censure_4-17-25;157521;46329;pdf
+2026-11-29;2026-11-29T19:03:38+00:00;tekst;US-CA;US-CA:Ferguson_Order-of-Suspension_04_24_25;1020;300;pdf
+2026-11-29;2026-11-29T19:03:40+00:00;tekst;US-CA;US-CA:Sullivan_Pub_Adm_5-9-25;17414;5121;pdf
+2026-11-29;2026-11-29T19:03:41+00:00;tekst;US-CA;US-CA:Bowers-07-08-25;50098;14734;pdf
+2026-11-29;2026-11-29T19:03:43+00:00;tekst;US-CA;US-CA:Kaddo-07-15-25;134352;39515;pdf
+2026-11-29;2026-11-29T19:03:44+00:00;tekst;US-CA;US-CA:Monguia-Public-Admonishment;40569;11932;pdf
+2026-11-29;2026-11-29T19:03:46+00:00;tekst;US-CA;US-CA:Heryford_DO_Censure_Stip_10-21-2025;28281;8317;pdf
+2026-11-29;2026-11-29T19:03:47+00:00;tekst;US-CA;US-CA:Rizo_DO_Pub_Adm_10-29-25;26099;7676;pdf
+2026-11-29;2026-11-29T19:03:49+00:00;tekst;US-CA;US-CA:Murray_DO_Censure_12-10-25;88890;26144;pdf
+2026-11-29;2026-11-29T19:03:50+00:00;tekst;US-CA;US-CA:Driessen_Pub_Adm_12-11-25;72076;21198;pdf
+2026-11-29;2026-11-29T19:03:52+00:00;tekst;US-CA;US-CA:Wolfe_Pub_Adm_12-16-25;37175;10933;pdf
+2026-11-29;2026-11-29T19:03:53+00:00;tekst;US-CA;US-CA:Archuleta_Pub_Adm_12-18-25;58592;17232;pdf
+2026-11-29;2026-11-29T19:03:55+00:00;tekst;US-CA;US-CA:Claustro_DO_Censure_Stip_03-24-2026;12282;3612;pdf
+2026-11-29;2026-11-29T19:03:56+00:00;tekst;US-CA;US-CA:Griego_DO_Pub_Adm_5-13-26;39986;11760;pdf
+2026-11-29;2026-11-29T19:03:58+00:00;tekst;US-CA;US-CA:Bryant-Deason_DO_Pub_Adm_5-19-26;15766;4637;pdf
+2026-11-29;2026-11-29T19:03:59+00:00;tekst;US-CA;US-CA:Draper-Decision-and-Order-11-10-26;183516;53975;pdf
+2026-11-29;2026-11-29T19:04:00+00:00;tekst;US-CA2;US-CA2:butte.courts.ca.gov/general-information/outreach-program;10547;3102;html
+2026-11-29;2026-11-29T19:04:02+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/documents/article_vi_current.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:04:03+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/documents/ca_code_judicial_ethics.pdf;149645;44013;pdf
+2026-11-29;2026-11-29T19:04:06+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/policy-administration/chief-justice-patricia-guerrero/civic-learning-initiative/power-democracy-civic-learning-initiative;3567;1049;html
+2026-11-29;2026-11-29T19:04:07+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/system/files;0;0;HTTP 404
+2026-11-29;2026-11-29T19:04:08+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/judicial-discipline-rule-making-committee;12324;3624;html
+2026-11-29;2026-11-29T19:04:09+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/CCJD Annual Report 2025-UA.pdf;46077;13552;pdf
+2026-11-29;2026-11-29T19:04:11+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Colo RJD_0.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:04:12+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Rule 3.6, Adopted 25.11.19-UA.pdf;8163;2400;pdf
+2026-11-29;2026-11-29T19:04:13+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Rule 34, Adopted 25.11.19-UA.pdf;5908;1737;pdf
+2026-11-29;2026-11-29T19:04:15+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Rule 35, Adopted 25.11.19-UA.pdf;2416;710;pdf
+2026-11-29;2026-11-29T19:04:16+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Rule 36, Adopted 25.11.19-UA.pdf;2594;762;pdf
+2026-11-29;2026-11-29T19:04:18+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Rule 37(e), Adopted 25.11.19-UA.pdf;1863;547;pdf
+2026-11-29;2026-11-29T19:04:18+00:00;tekst;US-DC;US-DC:cjdt.dc.gov/sites/default/files/dc/sites/cjdt/page_content/attachments/Determination_and_Undertaking_Judge_Melvin_R._Wright_7.17.2024.pdf;34947;10278;pdf
+2026-11-29;2026-11-29T19:04:35+00:00;tekst;US-DE;US-DE:courts.delaware.gov/Opinions/Download.aspx;0;0;HTTP 200
+2026-11-29;2026-11-29T19:04:36+00:00;tekst;US-DE;US-DE:courts.delaware.gov/forms/download.aspx;0;0;HTTP 200
+2026-11-29;2026-11-29T19:04:36+00:00;tekst;US-FED;US-FED:ca10.uscourts.gov/sites/ca10/files/misconduct/10-10-90002.O.pdf;3466;1019;pdf
+2026-11-29;2026-11-29T19:04:38+00:00;tekst;US-FED;US-FED:ca10.uscourts.gov/sites/ca10/files/misconduct/10-21-90022.J.pdf;28162;8282;pdf
+2026-11-29;2026-11-29T19:04:44+00:00;tekst;US-FED;US-FED:ca11.uscourts.gov/sites/default/files/judicial_complaints/11-25-90212 Judicial Council Order_0.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:04:45+00:00;tekst;US-FED;US-FED:cdn.ca9.uscourts.gov/datastore/ce9/2024/22-90121 News Release & Order and Certification.pdf;81732;24038;pdf
+2026-11-29;2026-11-29T19:04:46+00:00;tekst;US-FED;US-FED:cdn.ca9.uscourts.gov/datastore/misconduct/23-90037and23-90041-News-Release-Order.pdf;47554;13986;pdf
+2026-11-29;2026-11-29T19:04:46+00:00;tekst;US-FED;US-FED:media.ca11.uscourts.gov/opinions/pub/files/202310478.pdf;101179;29758;pdf
+2026-11-29;2026-11-29T19:04:47+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/c.c.d._no._22-01_0.pdf;17001;5000;pdf
+2026-11-29;2026-11-29T19:04:48+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/document/c.c.d.-no.-26-01-may-22-2026.pdf;16815;4945;pdf
+2026-11-29;2026-11-29T19:04:50+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/document/guide-vol02b-ch02.pdf;670824;197301;pdf
+2026-11-29;2026-11-29T19:04:53+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/guide-vol02b-ch02.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:04:54+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/guide-vol02b-ch02_0.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:04:55+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/vol02b-ch02.pdf;634356;186575;pdf
+2026-11-29;2026-11-29T19:04:56+00:00;tekst;US-FL;US-FL:acis.flcourts.gov/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/208ed67e-8afa-4dbd-9dad-d0f5c6eab4f0;0;0;html
+2026-11-29;2026-11-29T19:04:57+00:00;tekst;US-FL;US-FL:acis.flcourts.gov/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/c2299e12-b81b-4965-867e-8d09fc45e84c;0;0;html
+2026-11-29;2026-11-29T19:04:58+00:00;tekst;US-GA;US-GA:Notice-of-Pub.-Reprimand-S23Z0337.pdf;144;42;pdf
+2026-11-29;2026-11-29T19:04:58+00:00;tekst;US-GA2;US-GA2:gasupreme.us/wp-content/uploads/2024/06/s22z0180.pdf;114564;33695;pdf
+2026-11-29;2026-11-29T19:04:58+00:00;tekst;US-IL;US-IL:22 CC 1;0;0;pdf
+2026-11-29;2026-11-29T19:05:00+00:00;tekst;US-IL;US-IL:22 CC 2;3;0;pdf
+2026-11-29;2026-11-29T19:05:01+00:00;tekst;US-IL;US-IL:22 CC 3;6;1;pdf
+2026-11-29;2026-11-29T19:05:03+00:00;tekst;US-IL;US-IL:22 CC 4;112434;33068;pdf
+2026-11-29;2026-11-29T19:05:03+00:00;tekst;US-IN;US-IN:24S-JD-35;22977;6757;pdf
+2026-11-29;2026-11-29T19:05:04+00:00;tekst;US-IN;US-IN:24S-JD-393;10001;2941;pdf
+2026-11-29;2026-11-29T19:05:05+00:00;tekst;US-IN;US-IN:24S-JD-403;12444;3660;pdf
+2026-11-29;2026-11-29T19:05:06+00:00;tekst;US-IN;US-IN:25S-JD-198;17237;5069;pdf
+2026-11-29;2026-11-29T19:05:08+00:00;tekst;US-IN;US-IN:25S-JD-69;18333;5392;pdf
+2026-11-29;2026-11-29T19:05:10+00:00;tekst;US-IN;US-IN:25S-JD-80;58546;17219;pdf
+2026-11-29;2026-11-29T19:05:11+00:00;tekst;US-IN;US-IN:26S-JD-115;9843;2895;pdf
+2026-11-29;2026-11-29T19:05:12+00:00;tekst;US-IN;US-IN:26S-JD-312;16699;4911;pdf
+2026-11-29;2026-11-29T19:05:13+00:00;tekst;US-IN;US-IN:26S-JD-373;14281;4200;pdf
+2026-11-29;2026-11-29T19:05:13+00:00;tekst;US-JCR;US-JCR:acis.alabama.gov/displaydocs.cfm;0;0;HTTP 500
+2026-11-29;2026-11-29T19:05:14+00:00;tekst;US-JCR;US-JCR:cms4files.revize.com/mjtc/docs/MIJTC Final Report.7-31-24.pdf;93610;27532;pdf
+2026-11-29;2026-11-29T19:05:15+00:00;tekst;US-JCR;US-JCR:cms4files.revize.com/mjtc/docs/MSC order 10-9-26.pdf;27989;8232;pdf
+2026-11-29;2026-11-29T19:05:17+00:00;tekst;US-JCR;US-JCR:cms4files.revize.com/mjtc/formal_complaints_and_disciplined_judges/docs/FC 100.Judge Davis 9.23.22 FINAL Decision and Recommendation for Discipline.pdf;125333;36862;pdf
+2026-11-29;2026-11-29T19:05:18+00:00;tekst;US-JCR;US-JCR:cms4files.revize.com/mjtc/legal_authority/docs/Michigan Court Rules.9.200 et seq.pdf;60452;17780;pdf
+2026-11-29;2026-11-29T19:05:20+00:00;tekst;US-JCR;US-JCR:cms4files.revize.com/mjtc/legal_authority/docs/Subchapter 9.200 et seq.pdf;56311;16562;pdf
+2026-11-29;2026-11-29T19:05:58+00:00;tekst;US-JCR;US-JCR:courts.state.hi.us/news_and_reports/2025/07/chief-justice-recktenwald-comments-on-international-day-of-judicial-well-being;0;0;HTTP 0
+2026-11-29;2026-11-29T19:06:05+00:00;tekst;US-JCR;US-JCR:courts.state.md.us/sites/default/files/import/cjd/pdfs/cjd20180332019013nickersonfindingsoffact.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:06:05+00:00;tekst;US-JCR;US-JCR:drive.google.com/file/d/1hdwzXst6_glLd5qYEWex8EU54tABv_FU/view;70;20;html
+2026-11-29;2026-11-29T19:06:06+00:00;tekst;US-JCR;US-JCR:flcourts-media.flcourts.gov/content/download/2451682/opinion/Opinion_SC2025-0278.pdf;3395;998;pdf
+2026-11-29;2026-11-29T19:06:06+00:00;tekst;US-JCR;US-JCR:iowacourts.gov/courtcases/23450/embed/SupremeCourtOpinion;54726;16095;pdf
+2026-11-29;2026-11-29T19:06:07+00:00;tekst;US-JCR;US-JCR:jtc.courts.mi.gov/newsdetail_T2_R260.php;1056;310;html
+2026-11-29;2026-11-29T19:06:07+00:00;tekst;US-JCR;US-JCR:lacourt.ca.gov/pages/lp/community-outreach;36;10;html
+2026-11-29;2026-11-29T19:06:08+00:00;tekst;US-JCR;US-JCR:nebraskajudicial.gov/sites/default/files/opinions/89-1_1_0.pdf;5;1;pdf
+2026-11-29;2026-11-29T19:06:08+00:00;tekst;US-JCR;US-JCR:nmonesource.com/nmos/nmsc/en/item/521575/index.do;206;60;html
+2026-11-29;2026-11-29T19:06:24+00:00;tekst;US-JCR;US-JCR:onlinedocketssc.flcourts.org/DocketResults/CaseDocket;0;0;HTTP 0
+2026-11-29;2026-11-29T19:06:26+00:00;tekst;US-JCR;US-JCR:s3.documentcloud.org/documents/22139855/22-557-statement-of-charges.pdf;23657;6957;pdf
+2026-11-29;2026-11-29T19:06:29+00:00;tekst;US-JCR;US-JCR:tinyurl.com/y3kbvxox;72031;21185;pdf
+2026-11-29;2026-11-29T19:06:38+00:00;tekst;US-JCR;US-JCR:tinyurl.com/y7kw2aza;0;0;HTTP 0
+2026-11-29;2026-11-29T19:06:39+00:00;tekst;US-JCR;US-JCR:tinyurl.com/zxjfw4nf;382195;112410;pdf
+2026-11-29;2026-11-29T19:06:40+00:00;tekst;US-KY;US-KY:2024_privatereprimand_10242024.pdf;0;0;pdf
+2026-11-29;2026-11-29T19:06:42+00:00;tekst;US-KY;US-KY:2025AgreedOrderHall.pdf;3;0;pdf
+2026-11-29;2026-11-29T19:06:43+00:00;tekst;US-KY;US-KY:temporarysuspensionhall04182025.pdf;2;0;pdf
+2026-11-29;2026-11-29T19:06:44+00:00;tekst;US-KY;US-KY:2025AgreedOrderCurlin.pdf;1;0;pdf
+2026-11-29;2026-11-29T19:06:46+00:00;tekst;US-KY;US-KY:2025OrderofReinstatementKeithHHall.pdf;4670;1373;pdf
+2026-11-29;2026-11-29T19:06:47+00:00;tekst;US-KY;US-KY:2026_privatereprimand_01162026.pdf;3320;976;pdf
+2026-11-29;2026-11-29T19:06:49+00:00;tekst;US-KY;US-KY:2026PublicReprimandBevins.pdf;10650;3132;pdf
+2026-11-29;2026-11-29T19:06:51+00:00;tekst;US-KY;US-KY:2026PublicReprimandMcKenna.pdf;2;0;pdf
+2026-11-29;2026-11-29T19:06:52+00:00;tekst;US-KY;US-KY:2026_agreedorderOgden10262026.pdf;8;2;pdf
+2026-11-29;2026-11-29T19:07:02+00:00;tekst;US-KY2;US-KY2:appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/0f11effef3f96ba6eadfffc9e34b19ae18dbe1a17f88d5babba5a9ec368d2b5d/download;192686;56672;pdf
+2026-11-29;2026-11-29T19:07:02+00:00;tekst;US-LA;US-LA:2025-O-00390 25-0390.O.PC.pdf;3602;1059;pdf
+2026-11-29;2026-11-29T19:07:03+00:00;tekst;US-LA;US-LA:2024-O-00704 24-0704.O.action.pdf;893;262;pdf
+2026-11-29;2026-11-29T19:07:05+00:00;tekst;US-LA;US-LA:2024-O-00931 24-0931.O.action.pdf;3177;934;pdf
+2026-11-29;2026-11-29T19:07:06+00:00;tekst;US-LA;US-LA:2025-O-00994 25-0994.O.OPN.pdf;46662;13724;pdf
+2026-11-29;2026-11-29T19:07:08+00:00;tekst;US-LA;US-LA:2025-O-01127 25-1127.O.OPN.pdf;48117;14152;pdf
+2026-11-29;2026-11-29T19:07:10+00:00;tekst;US-LA;US-LA:2025-O-01359 25-1359.O.action.re.pdf;953;280;pdf
+2026-11-29;2026-11-29T19:07:11+00:00;tekst;US-LA;US-LA:2025-O-01515 25-1515.O.action.pdf;888;261;pdf
+2026-11-29;2026-11-29T19:07:13+00:00;tekst;US-LA;US-LA:2024-O-01459 24-1459.O.action.pdf;898;264;pdf
+2026-11-29;2026-11-29T19:07:14+00:00;tekst;US-LA;US-LA:2026-O-00693 26-0693.O.PC.pdf;3003;883;pdf
+2026-11-29;2026-11-29T19:07:15+00:00;tekst;US-LA;US-LA:2025-O-00723 25-0723.O.PC.pdf;3015;886;pdf
+2026-11-29;2026-11-29T19:07:17+00:00;tekst;US-LA;US-LA:2026-O-00175 26-0175.O.action.pdf;901;265;pdf
+2026-11-29;2026-11-29T19:07:18+00:00;tekst;US-LA;US-LA:2026-O-00176 26-0176.O.action.pdf;901;265;pdf
+2026-11-29;2026-11-29T19:07:20+00:00;tekst;US-LA;US-LA:2026-O-00188 26-0188.O.action.pdf;901;265;pdf
+2026-11-29;2026-11-29T19:07:21+00:00;tekst;US-LA;US-LA:2026-O-00191 26-0191.O.action.pdf;901;265;pdf
+2026-11-29;2026-11-29T19:07:23+00:00;tekst;US-LA;US-LA:2026-O-00206 26-0206.O.PC.pdf;4473;1315;pdf
+2026-11-29;2026-11-29T19:07:24+00:00;tekst;US-LA;US-LA:2024-O-00704 24-0704.O.action.re.pdf;945;277;pdf
+2026-11-29;2026-11-29T19:07:26+00:00;tekst;US-LA;US-LA:2025-O-01449 25-1449.O.OPN.pdf;43614;12827;pdf
+2026-11-29;2026-11-29T19:07:27+00:00;tekst;US-LA;US-LA:2025-O-01587 25-1587.O.OPN.pdf;17904;5265;pdf
+2026-11-29;2026-11-29T19:07:29+00:00;tekst;US-LA;US-LA:2026-O-00533 26-0533.O.action.pdf;899;264;pdf
+2026-11-29;2026-11-29T19:07:30+00:00;tekst;US-LA;US-LA:2025-O-01359 25-1359.O.action.pdf;907;266;pdf
+2026-11-29;2026-11-29T19:07:32+00:00;tekst;US-LA;US-LA:2025-O-00320 25-0320.O.OPN.pdf;45202;13294;pdf
+2026-11-29;2026-11-29T19:07:33+00:00;tekst;US-LA;US-LA:2026-O-01301 NR049_26-1301.O.action.pdf;3127;919;pdf
+2026-11-29;2026-11-29T19:07:35+00:00;tekst;US-LA;US-LA:2025-O-00879 25-0879.O.OPN.pdf;60609;17826;pdf
+2026-11-29;2026-11-29T19:07:36+00:00;tekst;US-LA;US-LA:2024-O-00976 24-0976.O.OPN.pdf;47803;14059;pdf
+2026-11-29;2026-11-29T19:07:38+00:00;tekst;US-LA;US-LA:2026-O-00995 NR043_26-0995.O.PC.pdf;2216;651;pdf
+2026-11-29;2026-11-29T19:07:44+00:00;tekst;US-ME;US-ME:cjc.maine.gov/pdfs/Opinions/Opinion 05-2.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:07:45+00:00;tekst;US-ME;US-ME:courts.maine.gov/courts/sjc/lawcourt/2026/26me021.pdf;43585;12819;pdf
+2026-11-29;2026-11-29T19:07:45+00:00;tekst;US-ME;US-ME:courts.maine.gov/news/connors/index.html;6025;1772;html
+2026-11-29;2026-11-29T19:07:47+00:00;tekst;US-ME;US-ME:courts.maine.gov/news/connors/jud-24-3/order_2025-06-27.pdf;1;0;pdf
+2026-11-29;2026-11-29T19:07:47+00:00;tekst;US-MI;US-MI:courts.michigan.gov/493302/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/proposed-orders/2023-35_2025-03-06_formor_propamdmcjc3-mrpc6.5.pdf;9375;2757;pdf
+2026-11-29;2026-11-29T19:07:49+00:00;tekst;US-MI;US-MI:courts.michigan.gov/49b32b/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/adopted-orders/2022-48_2025-05-21_formor_amdmcjc3.pdf;4976;1463;pdf
+2026-11-29;2026-11-29T19:07:51+00:00;tekst;US-MI;US-MI:courts.michigan.gov/49c60c/siteassets/case-documents/uploads/sct/public/orders/168569_8_01.pdf;27987;8231;pdf
+2026-11-29;2026-11-29T19:07:52+00:00;tekst;US-MI;US-MI:courts.michigan.gov/4a15f7/siteassets/news-releases/2025/mijtc-phase-ii-report.pdf;91256;26840;pdf
+2026-11-29;2026-11-29T19:07:53+00:00;tekst;US-MI;US-MI:courts.michigan.gov/4a7595/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/adopted-orders/2023-35_2025-10-01_formor_amdmcjccanon3.pdf;4188;1231;pdf
+2026-11-29;2026-11-29T19:07:56+00:00;tekst;US-MN;US-MN:Final Reprimand Quinn(1).pdf;45699;13440;pdf
+2026-11-29;2026-11-29T19:07:57+00:00;tekst;US-MN;US-MN:Public Reprimand Mayer(1).pdf;6535;1922;pdf
+2026-11-29;2026-11-29T19:07:58+00:00;tekst;US-MN;US-MN:2505_Public Reprimand.pdf;12764;3754;pdf
+2026-11-29;2026-11-29T19:08:00+00:00;tekst;US-MN;US-MN:Public Reprimand - Worke.pdf;7732;2274;pdf
+2026-11-29;2026-11-29T19:08:20+00:00;tekst;US-MO;US-MO:courts.mo.gov/courts/ClerkHandbooksP2RulesOnly.nsf/c0c6ffa99df4993f86256ba50057dcb8/83b72f5db663c2bf86256ca6005212a0;0;0;HTTP 0
+2026-11-29;2026-11-29T19:08:35+00:00;tekst;US-MO;US-MO:courts.mo.gov/file.jsp;0;0;HTTP 0
+2026-11-29;2026-11-29T19:08:50+00:00;tekst;US-MO;US-MO:courts.mo.gov/page.jsp;0;0;HTTP 0
+2026-11-29;2026-11-29T19:08:50+00:00;tekst;US-MS;US-MS:courts.ms.gov/images/Opinions/CO179394.pdf;115019;33829;pdf
+2026-11-29;2026-11-29T19:08:51+00:00;tekst;US-MS;US-MS:judicialperformance.ms.gov/sites/judicial/files/rules.pdf;30054;8839;pdf
+2026-11-29;2026-11-29T19:08:52+00:00;tekst;US-MT;US-MT:courts.mt.gov/Courts/boards/2025_JSC-Report_69th-Leglislature.pdf;300423;88359;pdf
+2026-11-29;2026-11-29T19:08:52+00:00;tekst;US-NC;US-NC:In-re-Foster-2024-SC-Opinion.pdf?VersionId=sa7oBurVqSYycPzJlruHSeAeHiq0N0.T;35369;10402;pdf
+2026-11-29;2026-11-29T19:08:54+00:00;tekst;US-NC;US-NC:In-re-Kimble-SC-Opinion.pdf?VersionId=VvqhgyW3k0hFcf24rpVfanKOEMtQybNy;29183;8583;pdf
+2026-11-29;2026-11-29T19:08:58+00:00;tekst;US-NC2;US-NC2:appellate.nccourts.org/opinions/;16771;4932;html
+2026-11-29;2026-11-29T19:08:59+00:00;tekst;US-NM2;US-NM2:lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-12-14.pdf;4;1;pdf
+2026-11-29;2026-11-29T19:09:01+00:00;tekst;US-NM2;US-NM2:lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-Social_Media.pdf;29;8;pdf
+2026-11-29;2026-11-29T19:09:12+00:00;tekst;SK;SK:42Do/1/2025;0;0;HTTP 404
+2026-11-29;2026-11-29T19:09:13+00:00;tekst;US-AL;US-AL:COJ 66 — : Final Judgment;7;2;pdf
+2026-11-29;2026-11-29T19:09:13+00:00;tekst;US-AR;US-AR:C.-Williams-Press-release.pdf;1;0;pdf
+2026-11-29;2026-11-29T19:09:15+00:00;tekst;US-AR2;US-AR2:media.ark.org/jddc/21188-Karren-Censure.pdf;13;3;pdf
+2026-11-29;2026-11-29T19:09:15+00:00;tekst;US-AZ;US-AZ:2024-155;14;4;pdf
+2026-11-29;2026-11-29T19:09:17+00:00;tekst;US-AZ;US-AZ:2024-246;83;24;pdf
+2026-11-29;2026-11-29T19:09:18+00:00;tekst;US-AZ;US-AZ:2025-342;26;7;pdf
+2026-11-29;2026-11-29T19:09:21+00:00;tekst;US-AZ;US-AZ:2025-503;286;84;pdf
+2026-11-29;2026-11-29T19:09:22+00:00;tekst;US-AZ;US-AZ:2025-527;286;84;pdf
+2026-11-29;2026-11-29T19:09:23+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/documents/article_vi_current.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:09:24+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/system/files;0;0;HTTP 404
+2026-11-29;2026-11-29T19:09:24+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Colo RJD_0.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:09:41+00:00;tekst;US-DE;US-DE:courts.delaware.gov/Opinions/Download.aspx;0;0;HTTP 200
+2026-11-29;2026-11-29T19:09:42+00:00;tekst;US-DE;US-DE:courts.delaware.gov/forms/download.aspx;0;0;HTTP 200
+2026-11-29;2026-11-29T19:09:48+00:00;tekst;US-FED;US-FED:ca11.uscourts.gov/sites/default/files/judicial_complaints/11-25-90212 Judicial Council Order_0.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:09:49+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/guide-vol02b-ch02.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:09:50+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/guide-vol02b-ch02_0.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:09:50+00:00;tekst;US-FL;US-FL:acis.flcourts.gov/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/208ed67e-8afa-4dbd-9dad-d0f5c6eab4f0;0;0;html
+2026-11-29;2026-11-29T19:09:52+00:00;tekst;US-FL;US-FL:acis.flcourts.gov/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/c2299e12-b81b-4965-867e-8d09fc45e84c;0;0;html
+2026-11-29;2026-11-29T19:09:52+00:00;tekst;US-GA;US-GA:Notice-of-Pub.-Reprimand-S23Z0337.pdf;144;42;pdf
+2026-11-29;2026-11-29T19:09:53+00:00;tekst;US-IL;US-IL:22 CC 1;0;0;pdf
+2026-11-29;2026-11-29T19:09:54+00:00;tekst;US-IL;US-IL:22 CC 2;3;0;pdf
+2026-11-29;2026-11-29T19:09:55+00:00;tekst;US-IL;US-IL:22 CC 3;6;1;pdf
+2026-11-29;2026-11-29T19:09:56+00:00;tekst;US-JCR;US-JCR:acis.alabama.gov/displaydocs.cfm;0;0;HTTP 500
+2026-11-29;2026-11-29T19:10:35+00:00;tekst;US-JCR;US-JCR:courts.state.hi.us/news_and_reports/2025/07/chief-justice-recktenwald-comments-on-international-day-of-judicial-well-being;0;0;HTTP 0
+2026-11-29;2026-11-29T19:10:41+00:00;tekst;US-JCR;US-JCR:courts.state.md.us/sites/default/files/import/cjd/pdfs/cjd20180332019013nickersonfindingsoffact.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:10:41+00:00;tekst;US-JCR;US-JCR:drive.google.com/file/d/1hdwzXst6_glLd5qYEWex8EU54tABv_FU/view;70;20;html
+2026-11-29;2026-11-29T19:10:42+00:00;tekst;US-JCR;US-JCR:lacourt.ca.gov/pages/lp/community-outreach;36;10;html
+2026-11-29;2026-11-29T19:10:42+00:00;tekst;US-JCR;US-JCR:nebraskajudicial.gov/sites/default/files/opinions/89-1_1_0.pdf;5;1;pdf
+2026-11-29;2026-11-29T19:10:42+00:00;tekst;US-JCR;US-JCR:nmonesource.com/nmos/nmsc/en/item/521575/index.do;206;60;html
+2026-11-29;2026-11-29T19:10:58+00:00;tekst;US-JCR;US-JCR:onlinedocketssc.flcourts.org/DocketResults/CaseDocket;0;0;HTTP 0
+2026-11-29;2026-11-29T19:10:59+00:00;tekst;US-JCR;US-JCR:s3.documentcloud.org/documents/22139837/22-557-camilletti-recommended-decision.pdf;11456;3369;pdf
+2026-11-29;2026-11-29T19:11:20+00:00;tekst;US-JCR;US-JCR:tinyurl.com/y7kw2aza;0;0;HTTP 0
+2026-11-29;2026-11-29T19:11:21+00:00;tekst;US-KY;US-KY:2024_privatereprimand_10242024.pdf;0;0;pdf
+2026-11-29;2026-11-29T19:11:22+00:00;tekst;US-KY;US-KY:2025AgreedOrderHall.pdf;3;0;pdf
+2026-11-29;2026-11-29T19:11:24+00:00;tekst;US-KY;US-KY:temporarysuspensionhall04182025.pdf;2;0;pdf
+2026-11-29;2026-11-29T19:11:25+00:00;tekst;US-KY;US-KY:2025AgreedOrderCurlin.pdf;1;0;pdf
+2026-11-29;2026-11-29T19:11:27+00:00;tekst;US-KY;US-KY:2026PublicReprimandMcKenna.pdf;2;0;pdf
+2026-11-29;2026-11-29T19:11:28+00:00;tekst;US-KY;US-KY:2026_agreedorderOgden10262026.pdf;8;2;pdf
+2026-11-29;2026-11-29T19:11:34+00:00;tekst;US-ME;US-ME:cjc.maine.gov/pdfs/Opinions/Opinion 05-2.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:11:34+00:00;tekst;US-ME;US-ME:courts.maine.gov/news/connors/jud-24-3/order_2025-06-27.pdf;1;0;pdf
+2026-11-29;2026-11-29T19:11:49+00:00;tekst;US-MO;US-MO:courts.mo.gov/courts/ClerkHandbooksP2RulesOnly.nsf/c0c6ffa99df4993f86256ba50057dcb8/83b72f5db663c2bf86256ca6005212a0;0;0;HTTP 0
+2026-11-29;2026-11-29T19:12:04+00:00;tekst;US-MO;US-MO:courts.mo.gov/file.jsp;0;0;HTTP 0
+2026-11-29;2026-11-29T19:12:19+00:00;tekst;US-MO;US-MO:courts.mo.gov/page.jsp;0;0;HTTP 0
+2026-11-29;2026-11-29T19:12:20+00:00;tekst;US-NM2;US-NM2:lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-12-14.pdf;4;1;pdf
+2026-11-29;2026-11-29T19:12:21+00:00;tekst;US-NM2;US-NM2:lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-Social_Media.pdf;29;8;pdf
+2026-11-29;2026-11-29T19:12:23+00:00;tekst;US-NV;US-NV:2022-062-P & 2023-039-P;1043;306;pdf
+2026-11-29;2026-11-29T19:12:24+00:00;tekst;US-NV;US-NV:2023-100-P;6;1;pdf
+2026-11-29;2026-11-29T19:12:26+00:00;tekst;US-NV;US-NV:2023-002-P and 2023-127-P;7;2;pdf
+2026-11-29;2026-11-29T19:12:27+00:00;tekst;US-NV;US-NV:2022-124-P, 2022-134-P and 2022-173-P;10;2;pdf
+2026-11-29;2026-11-29T19:12:28+00:00;tekst;US-NV;US-NV:2024-ADM-02;20;5;pdf
+2026-11-29;2026-11-29T19:12:30+00:00;tekst;US-NV;US-NV:2024-031-P;5;1;pdf
+2026-11-29;2026-11-29T19:12:32+00:00;tekst;US-NV;US-NV:2023-155-P;5;1;pdf
+2026-11-29;2026-11-29T19:12:33+00:00;tekst;US-NV;US-NV:2024-103-P & 2024-105-P;10;2;pdf
+2026-11-29;2026-11-29T19:12:35+00:00;tekst;US-NV;US-NV:2024-224-P;1876;551;pdf
+2026-11-29;2026-11-29T19:12:36+00:00;tekst;US-NV;US-NV:2025-041-P & 2025-156-P;12981;3817;pdf
+2026-11-29;2026-11-29T19:12:36+00:00;tekst;US-OH;US-OH:2024-Ohio-551;22244;6542;pdf
+2026-11-29;2026-11-29T19:12:38+00:00;tekst;US-OH;US-OH:2024-Ohio-3141;22949;6749;pdf
+2026-11-29;2026-11-29T19:12:39+00:00;tekst;US-OH;US-OH:2024-Ohio-4608;144205;42413;pdf
+2026-11-29;2026-11-29T19:12:41+00:00;tekst;US-OH;US-OH:2025-Ohio-910;24824;7301;pdf
+2026-11-29;2026-11-29T19:12:42+00:00;tekst;US-OH;US-OH:2025-Ohio-5239;198711;58444;pdf
+2026-11-29;2026-11-29T19:12:44+00:00;tekst;US-OH;US-OH:2026-Ohio-45;41299;12146;pdf
+2026-11-29;2026-11-29T19:12:45+00:00;tekst;US-OH;US-OH:2026-Ohio-1126;116012;34121;pdf
+2026-11-29;2026-11-29T19:12:47+00:00;tekst;US-OH;US-OH:2026-Ohio-1991;57850;17014;pdf
+2026-11-29;2026-11-29T19:12:48+00:00;tekst;US-OH;US-OH:2026-Ohio-3173;54173;15933;pdf
+2026-11-29;2026-11-29T19:12:48+00:00;tekst;US-OK;US-OK:oscn.net/applications/oscn/DeliverDocument.asp;0;0;HTTP 201
+2026-11-29;2026-11-29T19:12:49+00:00;tekst;US-PA;US-PA:2 JD 2023 2024-02-01;0;0;pdf
+2026-11-29;2026-11-29T19:12:50+00:00;tekst;US-PA;US-PA:1 JD 2024 2024-03-13;1;0;pdf
+2026-11-29;2026-11-29T19:12:52+00:00;tekst;US-PA;US-PA:2 JD 2022 2024-03-13;23;6;pdf
+2026-11-29;2026-11-29T19:12:53+00:00;tekst;US-PA;US-PA:1 JD 2023 2024-05-03;83;24;pdf
+2026-11-29;2026-11-29T19:12:55+00:00;tekst;US-PA;US-PA:1 JD 2023 2024-07-11;0;0;pdf
+2026-11-29;2026-11-29T19:12:56+00:00;tekst;US-PA;US-PA:2 JD 2022 2024-07-11;0;0;pdf
+2026-11-29;2026-11-29T19:12:58+00:00;tekst;US-PA;US-PA:1 JD 2023 2024-10-07;2;0;pdf
+2026-11-29;2026-11-29T19:12:59+00:00;tekst;US-PA;US-PA:3 JD 2024 2024-10-09;0;0;pdf
+2026-11-29;2026-11-29T19:13:01+00:00;tekst;US-PA;US-PA:2 JD 2022 2024-10-16;5;1;pdf
+2026-11-29;2026-11-29T19:13:02+00:00;tekst;US-PA;US-PA:1 JD 2024 2024-11-07;0;0;pdf
+2026-11-29;2026-11-29T19:13:04+00:00;tekst;US-PA;US-PA:1 JD 2025 2025-09-17;0;0;pdf
+2026-11-29;2026-11-29T19:13:05+00:00;tekst;US-PA;US-PA:1 JD 2026 2026-05-22;2;0;pdf
+2026-11-29;2026-11-29T19:13:07+00:00;tekst;US-PA;US-PA:2 JD 2026 2026-07-31;0;0;pdf
+2026-11-29;2026-11-29T19:13:07+00:00;tekst;US-SC;US-SC:sccourts.org/about/lawyer-judicial-discipline/summaries-of-judicial-complaint-dismissals-and-confidential-discipline/;8584;2524;html
+2026-11-29;2026-11-29T19:13:09+00:00;tekst;US-SC;US-SC:sccourts.org/courtReg/displayRule.cfm;0;0;HTTP 406
+2026-11-29;2026-11-29T19:13:11+00:00;tekst;US-SC;US-SC:sccourts.org/courtreg/displayRule.cfm;0;0;HTTP 406
+2026-11-29;2026-11-29T19:13:12+00:00;tekst;US-SC;US-SC:sccourts.org/media/courtOrders/PDFs/2024-12-11-02.pdf;3590;1055;pdf
+2026-11-29;2026-11-29T19:13:14+00:00;tekst;US-SC;US-SC:sccourts.org/media/courtOrders/PDFs/2025-06-25-02.pdf;4281;1259;pdf
+2026-11-29;2026-11-29T19:13:15+00:00;tekst;US-SC;US-SC:sccourts.org/media/nudcscww/odc-july-september-2025-summaries-of-judicial-dismissals.pdf;46071;13550;pdf
+2026-11-29;2026-11-29T19:13:16+00:00;tekst;US-SC;US-SC:sccourts.org/media/y5qaxnzl/occ-july-september-2025-summaries.pdf;21718;6387;pdf
+2026-11-29;2026-11-29T19:13:17+00:00;tekst;US-TX;US-TX:21-0714 (Hon. Gena Slaughter);3;0;pdf
+2026-11-29;2026-11-29T19:13:18+00:00;tekst;US-TX;US-TX:22-0153 (Hon. Lynette Montemayor);1;0;pdf
+2026-11-29;2026-11-29T19:13:20+00:00;tekst;US-TX;US-TX:23-0537 (Hon. Mark Morefield);2;0;pdf
+2026-11-29;2026-11-29T19:13:21+00:00;tekst;US-TX;US-TX:24-0165 (Hon. James Ames);2;0;pdf
+2026-11-29;2026-11-29T19:13:23+00:00;tekst;US-TX;US-TX:24-0167 (Hon. Marina Chavez-Soto);2;0;pdf
+2026-11-29;2026-11-29T19:13:24+00:00;tekst;US-TX;US-TX:24-0168 (Hon. Francisco Balderrama);2;0;pdf
+2026-11-29;2026-11-29T19:13:26+00:00;tekst;US-TX;US-TX:24-0170 (Hon. Miguel Salinas);2;0;pdf
+2026-11-29;2026-11-29T19:13:27+00:00;tekst;US-TX;US-TX:23-0176 (Hon. Jesus Nevarez);4;1;pdf
+2026-11-29;2026-11-29T19:13:29+00:00;tekst;US-TX;"US-TX:24-0166 (Hon. Lee ""Kenny"" Perez)";2;0;pdf
+2026-11-29;2026-11-29T19:13:30+00:00;tekst;US-TX;US-TX:20-1415 & 21-0679 (Hon. Franklin Bynum);7;2;pdf
+2026-11-29;2026-11-29T19:13:32+00:00;tekst;US-TX;US-TX:24-0492 (Hon. Shirley Mays);2;0;pdf
+2026-11-29;2026-11-29T19:13:33+00:00;tekst;US-TX;US-TX:21-0178 (Hon. Elia Cornejo Lopez);2;0;pdf
+2026-11-29;2026-11-29T19:13:35+00:00;tekst;US-TX;US-TX:CJC No. 23-0518 (Hon. James Oakley);5;1;pdf
+2026-11-29;2026-11-29T19:13:36+00:00;tekst;US-TX;US-TX:CJC No. 23-0921 (Hon. Laurine Blake);12688;3731;pdf
+2026-11-29;2026-11-29T19:13:38+00:00;tekst;US-TX;US-TX:CJC No. 25-0202 (Hon. Crystal Duke);2;0;pdf
+2026-11-29;2026-11-29T19:13:39+00:00;tekst;US-TX;US-TX:CJC Nos. 19-1353, 19-1355, 19-1356, 19-1357, 19-1358, 19-1384, 19-1385, 19-1388, 19-1449, 19-1472, 19-1483,19-1485, 19-1487, 19-1505, 19-1515, 19-1533, 19-1573, 19-1623, 19-1641, 19-1642, 19-1643 & 21-1723 (Hon. Marcos Lizarraga);2;0;pdf
+2026-11-29;2026-11-29T19:13:41+00:00;tekst;US-TX;US-TX:CJC No. 25-0391 (Hon. Russell Prasifka);1;0;pdf
+2026-11-29;2026-11-29T19:13:42+00:00;tekst;US-TX;US-TX:CJC No. 25-0303 (Hon. Marissa Garza);2;0;pdf
+2026-11-29;2026-11-29T19:13:44+00:00;tekst;US-TX;US-TX:CJC No. 25-0190 (Hon. Israel Garcia, Jr.);2;0;pdf
+2026-11-29;2026-11-29T19:13:45+00:00;tekst;US-TX;US-TX:CJC Nos. 22-1347, 24-0448, 24-0508, & 24-0625 (Hon. Mary Lou Alvarez);8;2;pdf
+2026-11-29;2026-11-29T19:13:46+00:00;tekst;US-TX;US-TX:CJC No. 24-0434 (Hon. Jason Dunn);3;0;pdf
+2026-11-29;2026-11-29T19:13:48+00:00;tekst;US-TX;US-TX:CJC No. 25-0188 (Hon. Ed Follis);2;0;pdf
+2026-11-29;2026-11-29T19:13:49+00:00;tekst;US-TX;US-TX:CJC No. 21-0950 (Hon. Millie Thompson);14616;4298;pdf
+2026-11-29;2026-11-29T19:13:51+00:00;tekst;US-TX;US-TX:CJC No. 22-0998 (Hon. Mario Gonzalez);2;0;pdf
+2026-11-29;2026-11-29T19:13:53+00:00;tekst;US-TX;US-TX:CJC No. 22-1563 (Hon. Lamar De La Cruz);2;0;pdf
+2026-11-29;2026-11-29T19:13:54+00:00;tekst;US-TX;US-TX:CJC No. 25-0123 (Hon. Lori Gray);14465;4254;pdf
+2026-11-29;2026-11-29T19:13:55+00:00;tekst;US-TX;US-TX:CJC Nos. 22-0515 & 22-1411 (Hon. Jennifer Eggen);20624;6065;pdf
+2026-11-29;2026-11-29T19:13:57+00:00;tekst;US-TX;US-TX:CJC No. 25-0832 (Hon. Jared Shaw);3;0;pdf
+2026-11-29;2026-11-29T19:13:59+00:00;tekst;US-TX;US-TX:CJC No. 25-0937 (Hon. Michael Towers);2;0;pdf
+2026-11-29;2026-11-29T19:14:00+00:00;tekst;US-TX;US-TX:CJC No. 25-0594 (Hon. Ruben Becerra);11064;3254;pdf
+2026-11-29;2026-11-29T19:14:02+00:00;tekst;US-TX;US-TX:CJC Nos. 24-0092, 24-0789, & 24-0890 (Hon. Steve Duble);7748;2278;pdf
+2026-11-29;2026-11-29T19:14:03+00:00;tekst;US-TX;US-TX:CJC Nos. 24-1101, & 25-0393 (Hon. Melissa Morris);9152;2691;pdf
+2026-11-29;2026-11-29T19:14:05+00:00;tekst;US-TX;US-TX:CJC No. 25-0232 (Hon. E. Mason Martin);2;0;pdf
+2026-11-29;2026-11-29T19:14:06+00:00;tekst;US-TX;US-TX:CJC Nos. 22-1490, 22-1533, 22-1547, & 22-1616 (Hon. Amber King);4;1;pdf
+2026-11-29;2026-11-29T19:14:08+00:00;tekst;US-TX;US-TX:CJC Nos. 24-0058 & 26-0278 (Hon. Stephanie Boyd);3;0;pdf
+2026-11-29;2026-11-29T19:14:09+00:00;tekst;US-TX;US-TX:21-1342 (Hon. Travis E. Kitchens, Jr.);8724;2565;pdf
+2026-11-29;2026-11-29T19:14:10+00:00;tekst;US-TX;US-TX:25-0046 (Hon. Barry Green);4011;1179;pdf
+2026-11-29;2026-11-29T19:14:12+00:00;tekst;US-TX;"US-TX:25-0078 (Hon. Francisco ""Frank"" Gutierrez)";13230;3891;pdf
+2026-11-29;2026-11-29T19:14:14+00:00;tekst;US-TX;US-TX:25-0258 (Hon. Don G. Adams);2;0;pdf
+2026-11-29;2026-11-29T19:14:15+00:00;tekst;US-TX;US-TX:26-0303 (Hon. Bennie Ochoa, III);2;0;pdf
+2026-11-29;2026-11-29T19:14:17+00:00;tekst;US-TX;US-TX:25-1249, 26-0870, 26-0892, 26-0895 & 26-1080 (Hon. Nathan Milliron);12295;3616;pdf
+2026-11-29;2026-11-29T19:14:22+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46877/black20-1032pub-adm-22822.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:14:29+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46878/mullin20-0511etalpub-rep-3422.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:14:36+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46879/black21-0135etalpub-warn-4722.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:14:43+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46884/wells20-0873pub-adm-oae-42022.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:14:50+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46890/jordan19-1137pub-adm-oae-51322.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:14:57+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46907/grissam22-1399pubwarn-003.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:14:57+00:00;tekst;US-TX2;US-TX2:txcourts.gov/media/1461440/259082.pdf;2421;712;pdf
+2026-11-29;2026-11-29T19:14:58+00:00;tekst;US-TX2;US-TX2:txcourts.gov/media/1461913/250288pc.pdf;1700;500;pdf
+2026-11-29;2026-11-29T19:14:59+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/index.php;2486;731;html
+2026-11-29;2026-11-29T19:15:12+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/10717CommissionDecisionFINAL.pdf;60637;17834;pdf
+2026-11-29;2026-11-29T19:15:24+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/10717SupremeCourtOrder.pdf;0;0;HTTP 429
+2026-11-29;2026-11-29T19:15:25+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/11478StipulationFINAL.pdf;15090;4438;pdf
+2026-11-29;2026-11-29T19:15:37+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/11705StipulationFINAL.pdf;20489;6026;pdf
+2026-11-29;2026-11-29T19:15:55+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2025/11005DecisionAndOrder.pdf;0;0;HTTP 429
+2026-11-29;2026-11-29T19:16:07+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2025/11005SupremeCourtOrder.pdf;0;0;HTTP 429
+2026-11-29;2026-11-29T19:16:25+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2025/12528Stipulation.pdf;0;0;HTTP 429
+2026-11-29;2026-11-29T19:16:37+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2026/12896StipFinal.pdf;17859;5252;pdf
+2026-11-29;2026-11-29T19:16:38+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/publications/other/ExecutiveDirectorPressRelease.pdf;2387;702;pdf
+2026-11-29;2026-11-29T19:16:44+00:00;tekst;US-WA;US-WA:courts.wa.gov/;0;0;HTTP 0
+2026-11-29;2026-11-29T19:16:51+00:00;tekst;US-WA;US-WA:courts.wa.gov/appellate_trial_courts/SupremeCourt/;0;0;HTTP 0
+2026-11-29;2026-11-29T19:16:58+00:00;tekst;US-WA;US-WA:courts.wa.gov/programs_orgs/pos_ethics/;0;0;HTTP 0
+2026-11-29;2026-11-29T19:16:59+00:00;tekst;US-WI;US-WI:wicourts.gov/courts/committees/judicialcommission/statutes.htm;14733;4333;html
+2026-11-29;2026-11-29T19:17:00+00:00;tekst;US-WI;US-WI:wicourts.gov/sc/judcond/DisplayDocument.pdf;0;0;HTTP 500
+2026-11-29;2026-11-29T19:17:02+00:00;tekst;US-WI;US-WI:wicourts.gov/sc/opinion/DisplayDocument.pdf;0;0;HTTP 500
+2026-11-29;2026-11-29T19:17:03+00:00;tekst;US-WV;US-WV:TallmanAdmonishment;15480;4552;pdf
+2026-11-29;2026-11-29T19:17:04+00:00;tekst;US-WV;US-WV:CodispotiAdmonishment_0;17713;5209;pdf
+2026-11-29;2026-11-29T19:17:05+00:00;tekst;US-WV;US-WV:2025 Montgomery Admonishment;14044;4130;pdf
+2026-11-29;2026-11-29T19:17:07+00:00;tekst;US-WV;US-WV:Dehaven Admonishment;17;5;pdf
+2026-11-29;2026-11-29T19:17:08+00:00;tekst;US-WV;US-WV:Judge Douglas Admonishment;6;1;pdf
+2026-11-29;2026-11-29T19:17:10+00:00;tekst;US-WV;US-WV:MagHarrisAdmon;5;1;pdf
+2026-11-29;2026-11-29T19:17:11+00:00;tekst;US-WV;US-WV:LuoniAdmonishment;11;3;pdf
+2026-11-29;2026-11-29T19:17:13+00:00;tekst;US-WV;US-WV:MagistrateRoxbyAdmonishment;14136;4157;pdf
+2026-11-29;2026-11-29T19:17:14+00:00;tekst;US-WV;US-WV:MagistrateRudolphWardAdmonishment;9;2;pdf
+2026-11-29;2026-11-29T19:17:16+00:00;tekst;US-WV;US-WV:MagSansomAdmonishment_Complaint159-2025_R;9637;2834;pdf
+2026-11-29;2026-11-29T19:17:16+00:00;tekst;US-WY;US-WY:judicialconduct.wyo.gov/establishment-of-commission/commission-rules;61468;18078;html
+2026-11-29;2026-11-29T19:17:58+00:00;tekst;US-TX;US-TX:21-0714 (Hon. Gena Slaughter);9096;2675;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:18:01+00:00;tekst;US-TX;US-TX:22-0153 (Hon. Lynette Montemayor);3845;1130;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:18:08+00:00;tekst;SK;SK:42Do/1/2025;0;0;HTTP 404
+2026-11-29;2026-11-29T19:18:20+00:00;tekst;US-AL;US-AL:COJ 66 — : Final Judgment;9588;2820;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:18:23+00:00;tekst;US-AR;US-AR:C.-Williams-Press-release.pdf;3390;997;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:18:35+00:00;tekst;US-AR2;US-AR2:media.ark.org/jddc/21188-Karren-Censure.pdf;11569;3402;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:18:45+00:00;tekst;US-AZ;US-AZ:2024-155;8966;2637;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:18:54+00:00;tekst;US-AZ;US-AZ:2024-246;9799;2882;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:19:07+00:00;tekst;US-AZ;US-AZ:2025-342;13620;4005;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:19:22+00:00;tekst;US-AZ;US-AZ:2025-503;13315;3916;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:19:37+00:00;tekst;US-AZ;US-AZ:2025-527;13315;3916;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:19:38+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/documents/article_vi_current.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:19:39+00:00;tekst;US-CA2;US-CA2:courts.ca.gov/system/files;0;0;HTTP 404
+2026-11-29;2026-11-29T19:19:40+00:00;tekst;US-CO;US-CO:ccjd.colorado.gov/sites/ccjd/files/documents/Colo RJD_0.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:19:57+00:00;tekst;US-DE;US-DE:courts.delaware.gov/Opinions/Download.aspx;0;0;HTTP 200
+2026-11-29;2026-11-29T19:19:58+00:00;tekst;US-DE;US-DE:courts.delaware.gov/forms/download.aspx;0;0;HTTP 200
+2026-11-29;2026-11-29T19:20:04+00:00;tekst;US-FED;US-FED:ca11.uscourts.gov/sites/default/files/judicial_complaints/11-25-90212 Judicial Council Order_0.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:20:05+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/guide-vol02b-ch02.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:20:06+00:00;tekst;US-FED;US-FED:uscourts.gov/sites/default/files/guide-vol02b-ch02_0.pdf;0;0;HTTP 404
+2026-11-29;2026-11-29T19:20:06+00:00;tekst;US-FL;US-FL:acis.flcourts.gov/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/208ed67e-8afa-4dbd-9dad-d0f5c6eab4f0;0;0;html
+2026-11-29;2026-11-29T19:20:08+00:00;tekst;US-FL;US-FL:acis.flcourts.gov/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/c2299e12-b81b-4965-867e-8d09fc45e84c;0;0;html
+2026-11-29;2026-11-29T19:20:12+00:00;tekst;US-GA;US-GA:Notice-of-Pub.-Reprimand-S23Z0337.pdf;2055;604;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:20:14+00:00;tekst;US-IL;US-IL:22 CC 1;1994;586;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:20:22+00:00;tekst;US-IL;US-IL:22 CC 2;10239;3011;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:20:38+00:00;tekst;US-IL;US-IL:22 CC 3;20636;6069;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:20:39+00:00;tekst;US-JCR;US-JCR:acis.alabama.gov/displaydocs.cfm;0;0;HTTP 500
+2026-11-29;2026-11-29T19:21:17+00:00;tekst;US-JCR;US-JCR:courts.state.hi.us/news_and_reports/2025/07/chief-justice-recktenwald-comments-on-international-day-of-judicial-well-being;0;0;HTTP 0
+2026-11-29;2026-11-29T19:21:23+00:00;tekst;US-JCR;US-JCR:courts.state.md.us/sites/default/files/import/cjd/pdfs/cjd20180332019013nickersonfindingsoffact.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:21:24+00:00;tekst;US-JCR;US-JCR:drive.google.com/file/d/1hdwzXst6_glLd5qYEWex8EU54tABv_FU/view;70;20;html
+2026-11-29;2026-11-29T19:21:25+00:00;tekst;US-JCR;US-JCR:lacourt.ca.gov/pages/lp/community-outreach;36;10;html
+2026-11-29;2026-11-29T19:21:40+00:00;tekst;US-JCR;US-JCR:nebraskajudicial.gov/sites/default/files/opinions/89-1_1_0.pdf;13498;3970;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:21:55+00:00;tekst;US-JCR;US-JCR:onlinedocketssc.flcourts.org/DocketResults/CaseDocket;0;0;HTTP 0
+2026-11-29;2026-11-29T19:22:24+00:00;tekst;US-JCR;US-JCR:tinyurl.com/y7kw2aza;0;0;HTTP 0
+2026-11-29;2026-11-29T19:22:25+00:00;tekst;US-JCR;US-JCR:nmonesource.com/nmos/nmsc/en/item/521575/index.do;206;60;html
+2026-11-29;2026-11-29T19:22:27+00:00;tekst;US-KY;US-KY:2024_privatereprimand_10242024.pdf;1616;475;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:22:34+00:00;tekst;US-KY;US-KY:2025AgreedOrderHall.pdf;6466;1901;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:22:39+00:00;tekst;US-KY;US-KY:temporarysuspensionhall04182025.pdf;4434;1304;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:22:42+00:00;tekst;US-KY;US-KY:2025AgreedOrderCurlin.pdf;2424;712;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:22:47+00:00;tekst;US-KY;US-KY:2026PublicReprimandMcKenna.pdf;3462;1018;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:23:00+00:00;tekst;US-KY;US-KY:2026_agreedorderOgden10262026.pdf;15463;4547;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:23:06+00:00;tekst;US-ME;US-ME:cjc.maine.gov/pdfs/Opinions/Opinion 05-2.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:23:08+00:00;tekst;US-ME;US-ME:courts.maine.gov/news/connors/jud-24-3/order_2025-06-27.pdf;1620;476;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:23:23+00:00;tekst;US-MO;US-MO:courts.mo.gov/courts/ClerkHandbooksP2RulesOnly.nsf/c0c6ffa99df4993f86256ba50057dcb8/83b72f5db663c2bf86256ca6005212a0;0;0;HTTP 0
+2026-11-29;2026-11-29T19:23:38+00:00;tekst;US-MO;US-MO:courts.mo.gov/file.jsp;0;0;HTTP 0
+2026-11-29;2026-11-29T19:23:53+00:00;tekst;US-MO;US-MO:courts.mo.gov/page.jsp;0;0;HTTP 0
+2026-11-29;2026-11-29T19:24:01+00:00;tekst;US-NM2;US-NM2:lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-12-14.pdf;8832;2597;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:24:13+00:00;tekst;US-NM2;US-NM2:lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-Social_Media.pdf;10987;3231;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:24:22+00:00;tekst;US-NV;US-NV:2023-100-P;8683;2553;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:24:36+00:00;tekst;US-NV;US-NV:2023-002-P and 2023-127-P;12662;3724;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:24:50+00:00;tekst;US-NV;US-NV:2022-124-P, 2022-134-P and 2022-173-P;13555;3986;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:01+00:00;tekst;US-NV;US-NV:2024-ADM-02;10201;3000;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:09+00:00;tekst;US-NV;US-NV:2024-031-P;6901;2029;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:18+00:00;tekst;US-NV;US-NV:2023-155-P;7700;2264;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:33+00:00;tekst;US-NV;US-NV:2024-103-P & 2024-105-P;16733;4921;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:34+00:00;tekst;US-OK;US-OK:oscn.net/applications/oscn/DeliverDocument.asp;0;0;HTTP 201
+2026-11-29;2026-11-29T19:25:35+00:00;tekst;US-PA;US-PA:2 JD 2023 2024-02-01;1474;433;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:38+00:00;tekst;US-PA;US-PA:1 JD 2024 2024-03-13;1394;410;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:25:48+00:00;tekst;US-PA;US-PA:2 JD 2022 2024-03-13;11140;3276;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:02+00:00;tekst;US-PA;US-PA:1 JD 2023 2024-05-03;13691;4026;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:03+00:00;tekst;US-PA;US-PA:1 JD 2023 2024-07-11;757;222;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:04+00:00;tekst;US-PA;US-PA:2 JD 2022 2024-07-11;747;219;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:09+00:00;tekst;US-PA;US-PA:1 JD 2023 2024-10-07;4767;1402;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:10+00:00;tekst;US-PA;US-PA:3 JD 2024 2024-10-09;327;96;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:18+00:00;tekst;US-PA;US-PA:2 JD 2022 2024-10-16;8946;2631;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:19+00:00;tekst;US-PA;US-PA:1 JD 2024 2024-11-07;1001;294;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:20+00:00;tekst;US-PA;US-PA:1 JD 2025 2025-09-17;629;185;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:24+00:00;tekst;US-PA;US-PA:1 JD 2026 2026-05-22;3340;982;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:25+00:00;tekst;US-PA;US-PA:2 JD 2026 2026-07-31;561;165;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:26+00:00;tekst;US-SC;US-SC:sccourts.org/courtReg/displayRule.cfm;0;0;HTTP 406
+2026-11-29;2026-11-29T19:26:27+00:00;tekst;US-SC;US-SC:sccourts.org/courtreg/displayRule.cfm;0;0;HTTP 406
+2026-11-29;2026-11-29T19:26:33+00:00;tekst;US-TX;US-TX:23-0537 (Hon. Mark Morefield);7254;2133;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:39+00:00;tekst;US-TX;US-TX:24-0165 (Hon. James Ames);5800;1705;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:43+00:00;tekst;US-TX;US-TX:24-0167 (Hon. Marina Chavez-Soto);5463;1606;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:48+00:00;tekst;US-TX;US-TX:24-0168 (Hon. Francisco Balderrama);5689;1673;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:26:53+00:00;tekst;US-TX;US-TX:24-0170 (Hon. Miguel Salinas);5406;1590;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:02+00:00;tekst;US-TX;US-TX:23-0176 (Hon. Jesus Nevarez);11411;3356;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:08+00:00;tekst;US-TX;"US-TX:24-0166 (Hon. Lee ""Kenny"" Perez)";6966;2048;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:26+00:00;tekst;US-TX;US-TX:20-1415 & 21-0679 (Hon. Franklin Bynum);24513;7209;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:33+00:00;tekst;US-TX;US-TX:24-0492 (Hon. Shirley Mays);6684;1965;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:39+00:00;tekst;US-TX;US-TX:21-0178 (Hon. Elia Cornejo Lopez);6565;1930;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:50+00:00;tekst;US-TX;US-TX:CJC No. 23-0518 (Hon. James Oakley);14873;4374;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:27:55+00:00;tekst;US-TX;US-TX:CJC No. 25-0202 (Hon. Crystal Duke);5573;1639;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:00+00:00;tekst;US-TX;US-TX:CJC Nos. 19-1353, 19-1355, 19-1356, 19-1357, 19-1358, 19-1384, 19-1385, 19-1388, 19-1449, 19-1472, 19-1483,19-1485, 19-1487, 19-1505, 19-1515, 19-1533, 19-1573, 19-1623, 19-1641, 19-1642, 19-1643 & 21-1723 (Hon. Marcos Lizarraga);4969;1461;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:04+00:00;tekst;US-TX;US-TX:CJC No. 25-0391 (Hon. Russell Prasifka);3833;1127;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:11+00:00;tekst;US-TX;US-TX:CJC No. 25-0303 (Hon. Marissa Garza);5962;1753;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:16+00:00;tekst;US-TX;US-TX:CJC No. 25-0190 (Hon. Israel Garcia, Jr.);4851;1426;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:40+00:00;tekst;US-TX;US-TX:CJC Nos. 22-1347, 24-0448, 24-0508, & 24-0625 (Hon. Mary Lou Alvarez);27398;8058;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:48+00:00;tekst;US-TX;US-TX:CJC No. 24-0434 (Hon. Jason Dunn);10278;3022;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:28:53+00:00;tekst;US-TX;US-TX:CJC No. 25-0188 (Hon. Ed Follis);6679;1964;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:00+00:00;tekst;US-TX;US-TX:CJC No. 22-0998 (Hon. Mario Gonzalez);8277;2434;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:07+00:00;tekst;US-TX;US-TX:CJC No. 22-1563 (Hon. Lamar De La Cruz);7662;2253;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:14+00:00;tekst;US-TX;US-TX:CJC No. 25-0832 (Hon. Jared Shaw);9679;2846;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:20+00:00;tekst;US-TX;US-TX:CJC No. 25-0937 (Hon. Michael Towers);7138;2099;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:25+00:00;tekst;US-TX;US-TX:CJC No. 25-0232 (Hon. E. Mason Martin);4718;1387;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:36+00:00;tekst;US-TX;US-TX:CJC Nos. 22-1490, 22-1533, 22-1547, & 22-1616 (Hon. Amber King);12675;3727;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:43+00:00;tekst;US-TX;US-TX:CJC Nos. 24-0058 & 26-0278 (Hon. Stephanie Boyd);7920;2329;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:49+00:00;tekst;US-TX;US-TX:25-0258 (Hon. Don G. Adams);7739;2276;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:29:54+00:00;tekst;US-TX;US-TX:26-0303 (Hon. Bennie Ochoa, III);5309;1561;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:30:00+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46877/black20-1032pub-adm-22822.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:30:06+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46878/mullin20-0511etalpub-rep-3422.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:30:13+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46879/black21-0135etalpub-warn-4722.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:30:20+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46884/wells20-0873pub-adm-oae-42022.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:30:27+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46890/jordan19-1137pub-adm-oae-51322.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:30:34+00:00;tekst;US-TX2;US-TX2:scjc.state.tx.us/media/46907/grissam22-1399pubwarn-003.pdf;0;0;HTTP 0
+2026-11-29;2026-11-29T19:30:46+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/10717SupremeCourtOrder.pdf;0;0;HTTP 429
+2026-11-29;2026-11-29T19:30:49+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2025/11005DecisionAndOrder.pdf;303036;89128;pdf
+2026-11-29;2026-11-29T19:31:00+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2025/11005SupremeCourtOrder.pdf;36113;10621;pdf
+2026-11-29;2026-11-29T19:31:12+00:00;tekst;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2025/12528Stipulation.pdf;0;0;HTTP 429
+2026-11-29;2026-11-29T19:31:18+00:00;tekst;US-WA;US-WA:courts.wa.gov/;0;0;HTTP 0
+2026-11-29;2026-11-29T19:31:25+00:00;tekst;US-WA;US-WA:courts.wa.gov/appellate_trial_courts/SupremeCourt/;0;0;HTTP 0
+2026-11-29;2026-11-29T19:31:32+00:00;tekst;US-WA;US-WA:courts.wa.gov/programs_orgs/pos_ethics/;0;0;HTTP 0
+2026-11-29;2026-11-29T19:31:33+00:00;tekst;US-WI;US-WI:wicourts.gov/sc/judcond/DisplayDocument.pdf;0;0;HTTP 500
+2026-11-29;2026-11-29T19:31:34+00:00;tekst;US-WI;US-WI:wicourts.gov/sc/opinion/DisplayDocument.pdf;0;0;HTTP 500
+2026-11-29;2026-11-29T19:31:46+00:00;tekst;US-WV;US-WV:Dehaven Admonishment;13337;3922;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:31:59+00:00;tekst;US-WV;US-WV:Judge Douglas Admonishment;15707;4619;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:32:09+00:00;tekst;US-WV;US-WV:MagHarrisAdmon;13640;4011;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:32:21+00:00;tekst;US-WV;US-WV:LuoniAdmonishment;14255;4192;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:32:37+00:00;tekst;US-WV;US-WV:MagistrateRudolphWardAdmonishment;16801;4941;pdf (OCR, вибіркові сторінки)
+2026-11-29;2026-11-29T19:32:57+00:00;paket;CA-ON;CA-ON:Justice Paul Currie — Summary of Decision;6965;1934;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;CZ;CZ:11 Kss 2/2023 - 237;11031;3065;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;CZ;CZ:16 Kss 5/2023 - 63;11030;3065;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;LV-DT;LV-DT:DT-1/2024;10030;2787;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;LV-TDK;LV-TDK:D-6/2025;8030;2232;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;SK;SK:31D/17/2021;3620;1005;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-CA;US-CA:Johnson_9_Cal.5th_CJP_Supp._1;11031;3065;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-FED;US-FED:cdn.ca9.uscourts.gov/datastore/misconduct/23-90037and23-90041-News-Release-Order.pdf;10030;2787;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-LA;US-LA:2025-O-00390 25-0390.O.PC.pdf;3080;855;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-OH;US-OH:2024-Ohio-551;10030;2787;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-PA;US-PA:2 JD 2022 2024-03-13;10029;2790;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-TX;US-TX:21-0714 (Hon. Gena Slaughter);9045;2512;пакет 01
+2026-11-29;2026-11-29T19:32:57+00:00;paket;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/11478StipulationFINAL.pdf;10029;2787;пакет 01
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;CA-ON;CA-ON:Justice Paul Currie — Summary of Decision;222;65;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;CZ;CZ:11 Kss 2/2023 - 237;2764;962;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;CZ;CZ:16 Kss 5/2023 - 63;225;76;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;LV-TDK;LV-TDK:D-6/2025;2565;893;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;SK;SK:31D/17/2021;2473;867;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-CA;US-CA:Johnson_9_Cal.5th_CJP_Supp._1;163;50;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-TX;US-TX:21-0714 (Hon. Gena Slaughter);2373;817;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-OH;US-OH:2024-Ohio-551;2327;808;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-PA;US-PA:2 JD 2022 2024-03-13;2246;782;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-LA;US-LA:2025-O-00390 25-0390.O.PC.pdf;2361;820;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-WA;US-WA:cjc.state.wa.us/materials/activity/public_actions/2024/11478StipulationFINAL.pdf;2765;959;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;US-FED;US-FED:cdn.ca9.uscourts.gov/datastore/misconduct/23-90037and23-90041-News-Release-Order.pdf;2805;971;
+2026-11-29;2026-11-29T19:35:49+00:00;rezultat;LV-DT;LV-DT:DT-1/2024;192;64;
