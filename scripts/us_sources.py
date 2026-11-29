@@ -339,3 +339,159 @@ US_SOURCES.update({
     "US-KY": "США, Кентуккі — Judicial Conduct Commission",
     "US-GA": "США, Джорджія — Judicial Qualifications Commission",
 })
+
+
+# ------------------------------------------------------------------ Нью-Мексико (WordPress REST API)
+NM_API = "https://www.nmjsc.org/wp-json/wp/v2/posts"
+NM_CATS = {25: "Disciplinary opinion (Supreme Court)", 26: "Public censure", 27: "Stipulation agreement / temporary suspension"}
+
+
+def collect_US_NM(since, until):
+    out, page = [], 1
+    while page <= 5:
+        q = urllib.parse.urlencode({"per_page": 100, "page": page, "categories": ",".join(map(str, NM_CATS)),
+                                    "_fields": "date,link,title,categories"})
+        st, txt = fetch(f"{NM_API}?{q}")
+        if st == 400 and page > 1:
+            break
+        if st != 200:
+            raise RuntimeError(f"HTTP {st}")
+        import json
+        items = json.loads(txt)
+        if not items:
+            break
+        for x in items:
+            title = one_line(x["title"]["rendered"])
+            years = re.findall(r"(19\d{2}|20\d{2})", title)   # дата публікації на сайті — дата перенесення, не рішення
+            if not years or not (since.year <= int(years[-1]) <= until.year):
+                continue
+            kind = NM_CATS.get((x.get("categories") or [0])[0], "decision")
+            out.append(_ucand("US-NM", title[:80], years[-1], title, x["link"], x["link"], kind, judge=title[:120],
+                              date_approx=True))
+        page += 1
+    return out
+
+
+US_COLLECTORS["US-NM"] = collect_US_NM
+US_SOURCES["US-NM"] = "США, Нью-Мексико — Judicial Standards Commission / Supreme Court"
+
+
+# ------------------------------------------------------------------ Огайо
+# Рішення щодо суддів ухвалює Верховний суд Огайо за доповіддю Board of Professional Conduct.
+# Пошук Reporter of Decisions: суд = Supreme Court of Ohio, тема «Judges», роки з–по.
+# Беремо «Judges—Misconduct» і «Judges—Alleged misconduct»; відводи (Affidavits of disqualification) — ні.
+OH_URL = "https://www.supremecourt.ohio.gov/rod/docs/"
+
+
+def _us_mdy(s):
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s or "")
+    return date(int(m[3]), int(m[1]), int(m[2])) if m else None
+
+
+def collect_US_OH(since, until):
+    page = _get(OH_URL)
+    form = {n: html.unescape(v) for n, v in
+            re.findall(r'<input type="hidden" name="([^"]+)" id="[^"]*" value="([^"]*)"', page)}
+    p = "ctl00$MainContent$"
+    form.update({p + "ddlCourt": "0", p + "ddlDecidedYearMin": str(since.year), p + "ddlDecidedYearMax": str(until.year),
+                 p + "ddlCounty": "", p + "tbTopics": "Judges", p + "ddlRowsPerPage": "200", p + "btnSubmit": "Submit",
+                 p + "tbQueryText": "", p + "tbCaseNumber": "", p + "tbAuthor": "", p + "tbWebCiteYear": "",
+                 p + "tbWebCiteNumber": "", p + "tbCitation": ""})
+    st, res = fetch(OH_URL, data=urllib.parse.urlencode(form).encode(),
+                    headers={"Content-Type": "application/x-www-form-urlencoded"})
+    if st != 200 or "This search returned" not in res:
+        raise RuntimeError(f"HTTP {st} (пошук Огайо)")
+    if re.search(r"Page\$2|>\s*2\s*</a>", res):
+        raise RuntimeError("понад 200 результатів — потрібне гортання")
+    out = []
+    for row in re.findall(r"(?s)<tr[^>]*>(.*?)</tr>", res):
+        cells = re.findall(r"(?s)<td[^>]*>(.*?)</td>", row)
+        if len(cells) < 8:
+            continue
+        caption, caseno, topics = one_line(cells[0]), one_line(cells[1]), one_line(cells[2])
+        if not re.match(r"Judges—(?:Alleged\s+)?misconduct", topics, re.I):
+            continue
+        d = _us_mdy(one_line(cells[5]))
+        if not in_range(d, since, until):
+            continue
+        webcite = one_line(cells[7])
+        href = re.search(r"href='([^']+\.pdf)'", cells[0]) or re.search(r'href="([^"]+\.pdf)"', cells[0])
+        doc = html.unescape(href.group(1)) if href else ""
+        sanction = topics.split("—")[-1].rstrip(".")
+        out.append(_ucand("US-OH", webcite or caseno, d.isoformat(), f"{caption} ({webcite}) — {topics}", doc, doc,
+                          "Supreme Court opinion", judge=caption, case_no=caseno, sanction=sanction))
+    return out
+
+
+US_COLLECTORS["US-OH"] = collect_US_OH
+US_SOURCES["US-OH"] = "США, Огайо — Supreme Court (Board of Professional Conduct)"
+
+
+# ------------------------------------------------------------------ Пенсильванія
+# Court of Judicial Discipline: перелік справ за роком порушення, на сторінці справи — документи з датою в назві.
+# Документи по суті (Opinion, Opinion and Order, Order Imposing Sanction, Judgment) — «judge»;
+# «Order» / «Order of Court» без уточнення — «check» (може бути й остаточним, визначає обробка);
+# тимчасові відсторонення, процесуальні накази й документи сторін — не беремо.
+PA_BASE = "https://www.pacourts.us"
+PA_LIST = PA_BASE + "/courts/court-of-judicial-discipline/court-cases"
+PA_KEEP = re.compile(r"^(?:Per Curiam\s+)?(?:Opinion|Memorandum Opinion|Order and Opinion|Order Imposing|"
+                     r"Sanction Order|Order of Sanction|Order and Judgment|Judgment|Final Order|Decision|"
+                     r"Order (?:Accepting|Approving)\s+(?:the\s+)?(?:Stipulation|Agreement)|Order of Court Imposing)", re.I)
+PA_SKIP = re.compile(r"Respondent|Board[’'`s]*\s|Motion|Brief|Memorandum of Law|Transcript|Witness|Exhibit|Petition|"
+                     r"Concerning|Scheduling|Hearing Order|Pretrial|Pre-Trial|Interim|Suspended Without Pay|"
+                     r"Ending Suspension|Continuance|conference judge|Appearance|Complaint|Denying", re.I)
+PA_ORDER = re.compile(r"^Order(?: of Court)?\b", re.I)
+PA_DATE = re.compile(r"([A-Za-z]+)\.?\s+(\d{1,2}),\s*(\d{4})")
+
+
+def collect_US_PA(since, until):
+    page = _get(PA_LIST)
+    cases = []
+    for href, label in links(page):
+        m = re.search(r"(\d+)\s*JD\s*(\d{2,4})\b", label)
+        if not m:
+            continue
+        y = int(m[2]) + (2000 if len(m[2]) == 2 else 0)
+        if y < since.year - 3 or y > until.year:      # рішення по суті зазвичай через 1–2 роки після порушення
+            continue
+        cases.append((urllib.parse.urljoin(PA_BASE, href), label, f"{m[1]} JD {y}"))
+    out, seen = [], set()
+    for url, label, jd in cases:
+        cp = _get(url)
+        judge = re.sub(r"\s*-?\s*(?:No\.?\s*)?\d+\s*JD.*$", "", label).strip(" -,")
+        for href, title in links(cp):
+            if "/Storage/media/pdfs/" not in href:
+                continue
+            title = title.replace("‌", "").strip()
+            core = re.sub(r"^[A-Za-z]+\.?\s+\d{1,2},\s*\d{4}\s*-\s*", "", title)   # формат «Nov. 6, 2025 - Order»
+            if PA_SKIP.search(core):
+                continue
+            if PA_KEEP.search(core):
+                pre = "judge"
+            elif PA_ORDER.search(core):
+                pre = "check"
+            else:
+                continue
+            d = None
+            dm = PA_DATE.search(title)
+            if dm and dm[1][:3].lower() in MON_NUM:
+                d = date(int(dm[3]), MON_NUM[dm[1][:3].lower()], int(dm[2]))
+            if d is None:
+                pm = re.search(r"/pdfs/(\d{4})(\d{2})(\d{2})/", href)
+                d = date(int(pm[1]), int(pm[2]), int(pm[3])) if pm else None
+            if not in_range(d, since, until):
+                continue
+            doc = urllib.parse.urljoin(PA_BASE, href)
+            if doc in seen:
+                continue
+            seen.add(doc)
+            c = _ucand("US-PA", f"{jd} {d.isoformat()}", d.isoformat(), f"{judge}, {jd} — {title}", url, doc,
+                       core.split("(")[0].strip(), judge=judge, case_no=jd)
+            if pre == "check":
+                c.update(prefilter="check", reason="наказ суду без назви виду — чи остаточний, визначає обробка")
+            out.append(c)
+    return out
+
+
+US_COLLECTORS["US-PA"] = collect_US_PA
+US_SOURCES["US-PA"] = "США, Пенсильванія — Court of Judicial Discipline"
