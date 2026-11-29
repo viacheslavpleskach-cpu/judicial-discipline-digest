@@ -221,3 +221,100 @@ US_COLLECTORS = {
     "US-CA": collect_US_CA, "US-AZ": collect_US_AZ, "US-TX": collect_US_TX, "US-NV": collect_US_NV,
     "US-WV": collect_US_WV, "US-AL": collect_US_AL,
 }
+
+
+# ------------------------------------------------------------------ спільний збирач за налаштуваннями
+MONTHS_EN = r"January|February|March|April|May|June|July|August|September|October|November|December|Jan\.?|Feb\.?|Mar\.?|Apr\.?|Jun\.?|Jul\.?|Aug\.?|Sept?\.?|Oct\.?|Nov\.?|Dec\.?"
+
+
+def guess_date(text: str, href: str, year_rx=None):
+    """Дата з тексту поруч із посиланням або з імені файлу; повертає (date|рядок року|None, точна?)."""
+    for rx in (r"(\d{1,2})/(\d{1,2})/(\d{4})", rf"({MONTHS_EN})\s+(\d{{1,2}}),?\s+(\d{{4}})"):
+        m = re.search(rx, text)
+        if m:
+            d = to_date(m.group(0).replace(",", "")) if "/" not in m.group(0) else None
+            if "/" in m.group(0):
+                try:
+                    d = date(int(m.group(3)), int(m.group(1)), int(m.group(2)))
+                except ValueError:
+                    d = None
+            if d:
+                return d, True
+    fn = urllib.parse.unquote(href)
+    m = re.search(r"(20\d{2})[.\-_](\d{2})[.\-_](\d{2})", fn)
+    if m:
+        try:
+            return date(int(m.group(1)), int(m.group(2)), int(m.group(3))), True
+        except ValueError:
+            pass
+    if year_rx:
+        m = re.search(year_rx, text + " " + fn)
+        if m:
+            y = int(m.group(1))
+            return str(y + (2000 if y < 50 else 1900) if y < 100 else y), False
+    m = re.search(r"/(20\d{2})/", fn)
+    if m:
+        return m.group(1), False
+    return None, False
+
+
+def collect_generic(src, cfg, since, until):
+    page = _get(cfg["url"])
+    m = re.search(r"(?s)<main.*?</main>", page)
+    body = m.group(0) if m else page
+    parts = re.split(r'(<a[^>]+href=["\'][^"\'#]+["\'][^>]*>.*?</a>)', body, flags=re.S | re.I)
+    out, seen = [], set()
+    for i, part in enumerate(parts):
+        mm = re.match(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', part, re.S | re.I)
+        if not mm:
+            continue
+        href, label = html.unescape(mm.group(1)), one_line(mm.group(2))
+        if not re.search(cfg["href"], href, re.I):
+            continue
+        if cfg.get("keep") and not re.search(cfg["keep"], label + " " + href, re.I):
+            continue
+        if cfg.get("skip") and re.search(cfg["skip"], label + " " + href, re.I):
+            continue
+        url = urllib.parse.urljoin(cfg["url"], href)
+        if url in seen:
+            continue
+        seen.add(url)
+        after = one_line(" ".join(parts[i + 1:i + 2]))[:200]
+        d, exact = guess_date(label + " " + after, href, cfg.get("year"))
+        if d is None:
+            continue
+        dd = d if isinstance(d, date) else date(int(d), 12, 31)
+        lookback = cfg.get("lookback", 0)     # для номерів за роком подання скарги, а не рішення
+        if not in_range(dd, since, until) and not (isinstance(d, str) and since.year - lookback <= int(d) <= until.year):
+            continue
+        num = re.search(cfg["number"], label + " " + after + " " + href) if cfg.get("number") else None
+        number = num.group(0) if num else urllib.parse.unquote(href.rsplit("/", 1)[-1])[:80]
+        out.append(_ucand(src, number, d, label, cfg["url"], url, cfg.get("kind", "public decision"),
+                          judge=label[:150], date_approx=not exact))
+    return out
+
+
+GENERIC = {
+    "US-MN": {"url": "https://www.bjs.state.mn.us/board-and-panel-public-reprimands", "href": r"/file/",
+              "keep": r"reprimand|censure|suspen|removal", "kind": "Public reprimand (Board on Judicial Standards)"},
+    "US-IN": {"url": "https://www.in.gov/courts/ojar/jd-process/disciplinary-opinions", "href": r"\.pdf|opinion\?Id=",
+              "keep": r"In the Matter", "year": r"\b(\d{2})S-JD-", "number": r"\d{2}S-JD-\d+",
+              "kind": "Indiana Supreme Court: judicial discipline opinion/order"},
+    "US-IL": {"url": "https://jib.illinois.gov/complaints-filed-with-the-courts-commission/orders-complaints.html",
+              "href": r"\.pdf", "keep": r"\bCC\b", "year": r"\b(\d{2})\s*CC\s*\d", "number": r"\d{2}\s*CC\s*\d+",
+              "lookback": 3, "kind": "Illinois Courts Commission: order (рік у номері — рік подання скарги)"},
+}
+
+
+def _make(src):
+    return lambda since, until: collect_generic(src, GENERIC[src], since, until)
+
+
+for _src in GENERIC:
+    US_COLLECTORS[_src] = _make(_src)
+
+US_SOURCES.update({
+    "US-MN": "США, Міннесота — Board on Judicial Standards",
+    "US-IN": "США, Індіана — Commission on Judicial Qualifications / Supreme Court",
+    "US-IL": "США, Іллінойс — Courts Commission",
+})
