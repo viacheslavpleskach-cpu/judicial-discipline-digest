@@ -487,10 +487,34 @@ def cmd_zvit(a):
     print("Примітка: «paket» ≈ вхідні токени уривків; «rezultat» ≈ вихідні токени Claude; службові токени сесії "
           "не входять — фактичну суму див. у звіті запуску.")
 
+# ------------------------------------------------------------------ sajt
+PUBLIC = ["id", "country", "jurisdiction", "body", "date", "date_approx", "number", "kind_uk", "judge",
+          "judge_position_uk", "title_uk", "misconduct_uk", "sanction", "sanction_uk", "summary_uk", "keywords_uk",
+          "url", "doc_url", "lang_name", "source", "note", "anonymized", "added", "added_run"]
+
+
+def cmd_sajt(a):
+    """docs/dani.json для спільної сторінки (вкладка «Дисциплінарна практика» в constitutional-courts-digest)."""
+    rows = []
+    for r in read_jsonl(RISHENNIA):
+        r = dict(r, jurisdiction=(r.get("body") or "").split(" — ")[0] or r.get("country", ""))
+        if r.get("anonymized") or str(r.get("src", r["id"])).startswith("LV-"):
+            r["judge"] = ""                       # Латвія — без імен суддів
+        rows.append({k: r.get(k) for k in PUBLIC})
+    rows.sort(key=lambda r: (str(r.get("date") or ""), r["id"]), reverse=True)
+    meta = {"updated": date.today().isoformat(), "since": a.since, "count": len(rows),
+            "last_run": max((r.get("added_run") or "" for r in rows), default=""),
+            "repo": "https://github.com/viacheslavpleskach-cpu/judicial-discipline-digest"}
+    out = Path(a.out) if a.out else ROOT / "docs" / "dani.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"meta": meta, "rishennia": rows}, ensure_ascii=False, separators=(",", ":")),
+                   encoding="utf-8")
+    print(f"{out}: {len(rows)} рішень, останній запуск {meta['last_run']}")
+
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["dysk", "teksty", "paket", "zapys", "stan", "zvit"])
+    ap.add_argument("cmd", choices=["dysk", "teksty", "paket", "zapys", "stan", "zvit", "sajt"])
     ap.add_argument("--dir", default="/tmp/dysk")
     ap.add_argument("--file", default="", help="zapys: додаткові файли результатів через кому (напр. з Диска)")
     ap.add_argument("--ids", default="", help="лише ці id через |")
@@ -500,11 +524,12 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--retry", action="store_true", help="teksty: повторно завантажити й кандидатів без тексту")
     ap.add_argument("--since", default="2024-01-01")
+    ap.add_argument("--out", default="", help="sajt: шлях до dani.json (типово docs/dani.json)")
     a = ap.parse_args()
     a.sources = [x.strip().upper() for x in a.sources.split(",") if x.strip()]
     a.ids = set(x for x in a.ids.split("|") if x)
     {"dysk": cmd_dysk, "teksty": cmd_teksty, "paket": cmd_paket, "zapys": cmd_zapys, "stan": cmd_stan,
-     "zvit": cmd_zvit}[a.cmd](a)
+     "zvit": cmd_zvit, "sajt": cmd_sajt}[a.cmd](a)
 
 
 if __name__ == "__main__":
