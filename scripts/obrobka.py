@@ -118,6 +118,29 @@ SANCTIONS = ["звільнення з посади", "пропозиція зв�
              "тимчасове відсторонення", "кримінальне покарання", "порушення встановлено, стягнення не визначено",
              "без стягнення", "закриття справи"]
 
+# Категорії порушень (Інструкція_обробки.md, розд. 3а); у полі kategorii перша — основна
+KATEGORII = ["затримки, невиконання службових обов'язків", "процесуальні порушення, права сторін",
+             "поведінка в засіданні, зневажливі висловлювання", "упередженість, конфлікт інтересів, самовідвід",
+             "одностороннє спілкування, втручання у справи", "використання посади у своїх інтересах чи близьких",
+             "ставлення до працівників і колег, домагання", "публічні висловлювання, соцмережі, політика",
+             "несумісність, адвокатська практика, фінанси, декларації",
+             "позаслужбова поведінка, правопорушення", "неправдивість, неспівпраця з дисциплінарним органом",
+             "обставини не розкрито"]
+
+
+def kategorii(r):
+    """Перевіряє kategorii з результату: лише значення з переліку, без повторів, основна — перша."""
+    out = []
+    for k in r.get("kategorii") or []:
+        k = str(k).strip()
+        if k not in KATEGORII:
+            print(f"  {r['id']}: невідома категорія «{k}» — пропущено")
+        elif k not in out:
+            out.append(k)
+    if not out:
+        print(f"  {r['id']}: категорію порушення не вказано")
+    return out
+
 
 def country_of(src):
     return COUNTRY.get(src.split("-")[0], src)
@@ -405,7 +428,8 @@ def record(r, c, old, run):
            "judge": "" if anon else r.get("judge", ""), "judge_position_uk": r.get("judge_position_uk", ""),
            "title_uk": r["title_uk"], "misconduct_uk": r.get("misconduct_uk", ""),
            "sanction": r["sanction"], "sanction_uk": r.get("sanction_uk", ""), "summary_uk": r["summary_uk"],
-           "keywords_uk": r.get("keywords_uk", []), "url": r.get("url") or c.get("url"),
+           "keywords_uk": r.get("keywords_uk", []), "kategorii": kategorii(r),
+           "url": r.get("url") or c.get("url"),
            "doc_url": r.get("doc_url") or c.get("doc_url"), "lang": c.get("lang", ""),
            "lang_name": LANG.get(c.get("lang", ""), ""), "source": c.get("source", ""), "note": r.get("note", ""),
            "anonymized": anon, "added": old.get("added") or date.today().isoformat(),
@@ -490,7 +514,7 @@ def cmd_zvit(a):
 # ------------------------------------------------------------------ sajt
 PUBLIC = ["id", "country", "jurisdiction", "body", "date", "date_approx", "number", "kind_uk", "judge",
           "judge_position_uk", "title_uk", "misconduct_uk", "sanction", "sanction_uk", "summary_uk", "keywords_uk",
-          "url", "doc_url", "lang_name", "source", "note", "anonymized", "added", "added_run"]
+          "kategorii", "url", "doc_url", "lang_name", "source", "note", "anonymized", "added", "added_run"]
 
 
 def cmd_sajt(a):
