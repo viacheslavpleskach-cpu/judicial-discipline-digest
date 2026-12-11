@@ -29,6 +29,8 @@ SOURCES = {
     "CA-ON": "Канада, Онтаріо — Судова рада Онтаріо (Ontario Judicial Council)",
     "RS": "Сербія — Висока судова рада (дисциплінарні органи)",
     "FI": "Фінляндія — Верховний суд (прецеденти щодо суддів, зокрема кримінальні)",
+    "LT-TGT": "Литва — Суд честі суддів (Teisėjų garbės teismas)",
+    "LT-TEDK": "Литва — Комісія з етики та дисципліни суддів (Teisėjų etikos ir drausmės komisija)",
 }
 
 
@@ -322,7 +324,84 @@ def collect_FI(since, until):
     return out
 
 
+# --------------------------------------------------------------- Литва: Суд честі суддів і Комісія з етики та дисципліни
+# З 11.12.2026 сайт віддає ці сторінки звичайному запиту (до того — лише браузеру, тому Литву збирало Chrome-завдання).
+# Ідентифікатор кандидата — той самий, що й у даних з реєстрів Chrome-завдання: «<код>:<Nr> <РРРР-ММ-ДД>», тож дублів немає.
+LT_BASE = "https://www.teismai.lt"
+LT_LISTS = {
+    "LT-TGT": "/lt/teismu-savivalda/teiseju-garbes-teismas/sprendimai/179",
+    "LT-TEDK": "/lt/teismu-savivalda/teiseju-etikos-ir-drausmes-komisija/sprendimai/184",
+}
+LT_MAX_PAGES = 20          # 10 записів на сторінку; списки впорядковано від новіших
+
+
+def _lt_items(page: str):
+    for blk in re.split(r'<div class="oneLegislation">', page)[1:]:
+        top = re.search(r'<div class="leg_top">.*?<a class="leg_link" href="([^"]+)"[^>]*>(.*?)</a>', blk, re.S)
+        if not top:
+            continue
+        vyd = one_line((re.search(r'<span class="ddoc_t">(.*?)</span>', top.group(2), re.S) or [None, ""])[1])
+        opys = one_line((re.search(r'<div class="hidden">\s*<p>(.*?)</p>', blk, re.S) or [None, ""])[1])
+        seps = [one_line(s) for s in re.findall(r'<span class="sep">(.*?)</span>', blk, re.S)]
+        f = {k: v for k, v in (s.split(":", 1) for s in seps if ":" in s)}
+        nr, rusis, data = f.get("Nr.", "").strip(), f.get("Rūšis", "").strip(), f.get("Data", "").strip()
+        assoc = blk.split('<div class="assocs">', 1)[1] if '<div class="assocs">' in blk else ""
+        related = [LT_BASE + html.unescape(h) if h.startswith("/") else html.unescape(h)
+                   for h in re.findall(r'<a class="leg_link" href="([^"]+)"', assoc)]
+        fail = html.unescape(top.group(1))
+        yield {"nr": nr, "data": data, "vyd": vyd, "rusis": rusis, "nazva": opys,
+               "fail": LT_BASE + fail if fail.startswith("/") else fail, "poviazani": related}
+
+
+def _lt_collect(src, since, until):
+    st, page = fetch(LT_BASE + LT_LISTS[src])
+    if st != 200 or blocked(page) or "oneLegislation" not in page:
+        raise RuntimeError(f"HTTP {st}: перелік недоступний або показано перевірку браузера")
+    pager = re.search(r'href="(/lt/teismu-savivalda/[^"]+?)/p\d+"', page)
+    out, stop = [], False
+    for n in range(LT_MAX_PAGES):
+        if n:
+            if not pager:
+                break
+            st, page = fetch(LT_BASE + pager.group(1) + f"/p{n * 10}")
+            if st != 200 or blocked(page):
+                raise RuntimeError(f"HTTP {st}: сторінка /p{n * 10} недоступна")
+        items = list(_lt_items(page))
+        if not items:
+            break
+        for x in items:
+            d = to_date(x["data"].replace(".", "-"))
+            if d and d < since:
+                stop = True
+                continue
+            if not in_range(d, since, until) or not x["nr"]:
+                continue
+            if src == "LT-TGT":
+                disc = bool(re.search(r"drausmės|LAT nutartis", x["rusis"], re.I))
+                if re.search(r"garbės gynimo", x["rusis"], re.I):
+                    disc = False
+            else:
+                disc = True
+            title = f"{x['vyd']}: {x['nazva'] or x['rusis'] or x['vyd']}"
+            out.append(cand(src, f"{x['nr']} {d.isoformat()}", d, title, x["fail"], x["fail"], kind=x["rusis"],
+                            prefilter="judge" if disc else "excluded",
+                            reason=x["rusis"] if disc else f"не дисциплінарне: {x['rusis']}",
+                            lang="lt", related=x["poviazani"]))
+        if stop:
+            break
+    return out
+
+
+def collect_LT_TGT(since, until):
+    return _lt_collect("LT-TGT", since, until)
+
+
+def collect_LT_TEDK(since, until):
+    return _lt_collect("LT-TEDK", since, until)
+
+
 COLLECTORS = {
     "CZ": collect_CZ, "LV-TDK": collect_LV_TDK, "LV-DT": collect_LV_DT, "SK": collect_SK,
     "CA-ON": collect_CA_ON, "RS": collect_RS, "FI": collect_FI,
+    "LT-TGT": collect_LT_TGT, "LT-TEDK": collect_LT_TEDK,
 }

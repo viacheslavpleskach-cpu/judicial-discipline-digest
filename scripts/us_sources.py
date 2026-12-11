@@ -497,3 +497,45 @@ def collect_US_PA(since, until):
 
 US_COLLECTORS["US-PA"] = collect_US_PA
 US_SOURCES["US-PA"] = "США, Пенсильванія — Court of Judicial Discipline"
+
+
+# ------------------------------------------------------------------ Мериленд
+# З 11.12.2026 сторінка публічних дій Комісії доступна звичайному запиту (до того її збирало Chrome-завдання).
+# Ідентифікатор — як у реєстрі Chrome-завдання: «US-MD:<останній сегмент шляху файлу>», тож дублів немає.
+# Дат рішень на сторінці немає: рік — з номера справи CJD чи зі шляху постанови Верховного суду (/coa/РРРР/),
+# дата приблизна (date_approx), тому період since/until не застосовується — беруться всі остаточні документи з 2024 року.
+MD_PAGE = "https://www.mdcourts.gov/cjd/publicactions"
+MD_FROM_YEAR = 2024
+MD_FINAL = re.compile(r"^(Findings of Fact|(Public )?Reprimand$|Order\b)", re.I)
+
+
+def collect_US_MD(since, until):
+    page = _get(MD_PAGE)
+    body = (re.search(r'(?s)<div[^>]+field--name-body.*?</article>', page) or [page])[0]
+    out = []
+    # кожна справа — пункт верхнього списку: «CJD 2024-033, … Прізвище, Ім'я» і вкладений список документів
+    for m in re.finditer(r'(?s)<li[^>]*>\s*([^<]*CJD[^<]*?)<ol>(.*?)</ol>', body):
+        head = one_line(m.group(1))
+        cases = re.findall(r"(\d{4})-\d{3}", head)
+        name = re.sub(r"^.*?(?:CJD[\s\d,&\-–.etal]*)", "", head).strip(" ,;&")
+        for href, label in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', m.group(2), re.S):
+            label = one_line(label)
+            if not MD_FINAL.search(label) or re.search(r"Notice", label, re.I):
+                continue
+            url = urllib.parse.urljoin(MD_PAGE, html.unescape(href))
+            path = urllib.parse.unquote(urllib.parse.urlsplit(url).path)
+            fn = path.rsplit("/", 1)[-1]
+            yr = re.search(r"/coa/(\d{4})/", path) or re.search(r"cjd(\d{4})", fn, re.I)
+            year = int(yr.group(1)) if yr else (int(cases[0]) if cases else 0)
+            if year < MD_FROM_YEAR:
+                continue
+            c = _ucand("US-MD", fn, str(year), f"{name} ({head.split(name)[0].strip(' ,')}) — {label}", MD_PAGE, url,
+                       label, judge=name, date_approx=True, case_no=", ".join(re.findall(r"\d{4}-\d{3}", head)))
+            out.append(c)
+    if not out and "CJD" not in body:
+        raise RuntimeError("перелік справ на сторінці не знайдено — можливо, змінилася розмітка")
+    return out
+
+
+US_COLLECTORS["US-MD"] = collect_US_MD
+US_SOURCES["US-MD"] = "США, Мериленд — Commission on Judicial Disabilities / Supreme Court of Maryland"
